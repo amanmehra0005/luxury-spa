@@ -61,20 +61,20 @@ const processSteps = [
 ];
 
 const pricingPlans = [
-  { title: "Aromatherapy Outlet", price: "₹1999", desc: "A calming first session at our Noida outlet, close to Sector 18.", features: ["Essential Oil Blend", "Gentle Full Body Technique", "Warm Oil Massage", "60 min Session"], icon: <FaSpa className="text-amber-500" />, highlight: false, badge: "Starter" },
-  { title: "Home Aromatherapy Spa", price: "₹14999", desc: "The same calming technique delivered to your home anywhere in Noida.", features: ["Custom Oil Selection", "Private Setting", "Full Body Technique", "90 min Session"], icon: <FaHotel className="text-amber-500" />, highlight: true, badge: "Most Popular" },
-  { title: "5 Star Hotel Aromatherapy Spa", price: "₹19999", desc: "A longer, more indulgent session at your Noida hotel with added treatments.", features: ["Foreign Therapist", "Private Suite", "Facial Add-on", "120 min Session"], icon: <FaCrown className="text-amber-500" />, highlight: false, badge: "Luxury" },
+  { title: "Aromatherapy Outlet", price: "₹1,499", desc: "A calming first session at our Noida outlet, close to Sector 18.", features: ["Essential Oil Blend", "Gentle Full Body Technique", "Warm Oil Massage", "60 min Session"], icon: <FaSpa className="text-amber-500" />, highlight: false, badge: "Starter" },
+  { title: "Home Aromatherapy Spa", price: "₹12,999", desc: "The same calming technique delivered to your home anywhere in Noida.", features: ["Custom Oil Selection", "Private Setting", "Full Body Technique", "120 min Session"], icon: <FaHotel className="text-amber-500" />, highlight: true, badge: "Most Popular" },
+  { title: "5 Star Hotel Aromatherapy Spa", price: "₹12,999", desc: "A longer, more indulgent session at your Noida hotel with added treatments.", features: ["Foreign Therapist", "Private Suite", "Facial Add-on", "120 min Session"], icon: <FaCrown className="text-amber-500" />, highlight: false, badge: "Luxury" },
 ];
 
 const faqs = [
-  { question: "What is the first visit offer for aromatherapy massage in Noida?", answer: "Our aromatherapy massage in Noida starts at just ₹1999 for a first-visit outlet session, close to Sector 18." },
+  { question: "What is the first visit offer for aromatherapy massage in Noida?", answer: "Our aromatherapy massage in Noida starts at just ₹1,499 for a first-visit outlet session, close to Sector 18." },
   { question: "Is your aromatherapy spa near Noida City Centre?", answer: "Yes, our outlet is close to Noida City Centre Metro Station, easy to reach from Sector 18, Sector 62, and Sector 63." },
   { question: "Which essential oils do you use for aromatherapy massage in Noida?", answer: "We offer lavender for relaxation, eucalyptus and peppermint for a refreshing effect, and chamomile for calming, sensitive skin — your therapist can recommend the right blend." },
   { question: "Is aromatherapy massage safe for people with allergies?", answer: "We always ask about allergies and skin sensitivities before your session, and can adjust the oil blend or skip aromatherapy oils altogether if needed." },
   { question: "Do you have Russian or other foreign therapists for aromatherapy massage in Noida?", answer: "Yes, our Russian, Thai, and Uzbek therapists are trained in aromatherapy blending alongside our experienced Indian staff, with sessions available from ₹2,800." },
   { question: "Can I book a night aromatherapy massage appointment in Noida?", answer: "Yes, evening and night appointments can be booked in advance through our 24/7 WhatsApp and Telegram help desk." },
   { question: "Do you offer home aromatherapy massage near Noida?", answer: "Yes, alongside our outlet, we send a therapist to your home anywhere in Noida for the same calming, essential-oil-based technique." },
-  { question: "How much does an aromatherapy massage cost in Noida?", answer: "An aromatherapy massage at our Noida outlet starts from ₹1999 for the first visit. Home and hotel packages start from ₹14,999 depending on duration." },
+  { question: "How much does an aromatherapy massage cost in Noida?", answer: "An aromatherapy massage at our Noida outlet starts from ₹1,499. Home and 5-star hotel packages are ₹12,999 for a 120-minute session." },
 ];
 
 export default function AromatherapyMassageNoidaPage() {
@@ -94,7 +94,7 @@ export default function AromatherapyMassageNoidaPage() {
               Aromatherapy Massage in <span className="text-amber-700">Noida</span> Near Sector 18
             </h1>
             <p className="mt-4 max-w-2xl text-lg leading-relaxed text-gray-700">
-              Our aromatherapy massage in Noida blends calming essential oils with gentle massage technique — a proper reset for the city's IT and corporate crowd, close to Sector 18 and Noida City Centre. First visit from ₹1999.
+              Our aromatherapy massage in Noida blends calming essential oils with gentle massage technique — a proper reset for the city's IT and corporate crowd, close to Sector 18 and Noida City Centre. First visit from ₹1,499.
             </p>
             <div className="mt-6 flex flex-wrap gap-3">
               <a href="https://wa.me/919990193385?text=Hi!%20How%20can%20I%20book%20an%20appointment%20at%20your%205-star%20hotel%20spa%20outlets%3A%20The%20Suryaa%20(NFC)%2C%20The%20Park%20(CP)%20or%20Novotel%20(Aerocity)%3F%20Please%20send%20me%20today%27s%20offer." className="inline-flex items-center gap-2 rounded-full bg-amber-600 px-6 py-3 font-semibold text-white shadow-lg transition hover:bg-amber-700">
@@ -121,7 +121,7 @@ export default function AromatherapyMassageNoidaPage() {
             </div>
             <div className="absolute -bottom-5 -left-5 rounded-2xl border border-amber-200 bg-white/95 px-4 py-3 shadow-lg">
               <p className="text-sm text-gray-600">Starting from</p>
-              <p className="font-semibold text-amber-700">₹1999 first visit</p>
+              <p className="font-semibold text-amber-700">₹1,499 first visit</p>
             </div>
           </div>
         </div>
@@ -164,7 +164,7 @@ export default function AromatherapyMassageNoidaPage() {
                 <div className="mb-3 flex h-11 w-11 items-center justify-center rounded-xl bg-amber-50 text-xl text-amber-600"><FaSpa /></div>
                 <h3 className="text-lg font-semibold text-[#1f1a17]">Close to Noida City Centre</h3>
                 <p className="mt-2 leading-relaxed text-gray-600">
-                  Easy to reach from Sector 18, Sector 62, and Sector 63. First visit from ₹1999, home and hotel spa options too.
+                  Easy to reach from Sector 18, Sector 62, and Sector 63. First visit from ₹1,499, home and hotel spa options too.
                 </p>
               </div>
 

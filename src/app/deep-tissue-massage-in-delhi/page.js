@@ -33,7 +33,7 @@ const serviceSchema = {
   url: PAGE_URL,
   image: IMAGE_URL,
   description:
-    "Deep tissue massage therapy in Delhi for neck, shoulder and back tension. At 24+ outlets across Delhi NCR, or at your home or hotel. From ₹1999.",
+    "Deep tissue massage therapy in Delhi for neck, shoulder and back tension. At 24+ outlets across Delhi NCR, or at your home or hotel. From ₹1499.",
   provider: {
     "@type": "Organization",
     name: "Luxury Russian Spa",
@@ -47,14 +47,13 @@ const serviceSchema = {
     { "@type": "City", name: "Noida" },
   ],
   offers: [
-    { "@type": "Offer", name: "Deep tissue massage at outlet, 60 min", price: "1999", priceCurrency: "INR" },
-    { "@type": "Offer", name: "Deep tissue massage at home or hotel, 90 min", price: "14999", priceCurrency: "INR" },
-    { "@type": "Offer", name: "5 star hotel deep tissue spa, 120 min", price: "19999", priceCurrency: "INR" },
+    { "@type": "Offer", name: "Deep tissue massage at outlet, 60 min", price: "1499", priceCurrency: "INR" },
+    { "@type": "Offer", name: "5 star hotel and home deep tissue spa, 120 min", price: "12999", priceCurrency: "INR" },
   ],
 };
 
 export const metadata = {
-  title: "Deep Tissue Massage in Delhi | Muscle Pain Relief From ₹1999",
+  title: "Deep Tissue Massage in Delhi | Muscle Pain Relief From ₹1499",
   description:
     "Deep tissue massage in Delhi for neck, shoulder and lower back pain. Firm pressure by experienced therapists at 24+ outlets or at home. See prices & book.",
   keywords: [
@@ -116,7 +115,7 @@ export const metadata = {
   openGraph: {
     title: "Deep Tissue Massage in Delhi | Firm Pressure for Back & Neck Pain",
     description:
-      "Slow, firm pressure on the knots that won't go away. At 24+ outlets across Delhi NCR or at your home. From ₹1999, price confirmed before you book.",
+      "Slow, firm pressure on the knots that won't go away. At 24+ outlets across Delhi NCR or at your home. From ₹1499, price confirmed before you book.",
     url: PAGE_URL,
     siteName: "Luxury Russian Spa",
     images: [{ url: IMAGE_URL, width: 1280, height: 854, alt: "Deep tissue massage in Delhi at Luxury Russian Spa" }],
@@ -126,7 +125,7 @@ export const metadata = {
     card: "summary_large_image",
     title: "Deep Tissue Massage in Delhi | Firm Pressure for Back & Neck Pain",
     description:
-      "Slow, firm pressure on the knots that won't go away. At 24+ outlets across Delhi NCR or at your home. From ₹1999, price confirmed before you book.",
+      "Slow, firm pressure on the knots that won't go away. At 24+ outlets across Delhi NCR or at your home. From ₹1499, price confirmed before you book.",
     images: [IMAGE_URL],
   },
 };

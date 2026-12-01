@@ -58,7 +58,7 @@ const topServices = [
     rank: "2",
     name: "Sandwich Massage (4-Hand Synchronized)",
     tag: "Ultimate Luxury Experience",
-    price: "From ₹1,999 (Offer) / ₹3,999",
+    price: "From ₹1,499 (Offer) / ₹3,999",
     duration: "60 - 90 Minutes",
     description:
       "Performed simultaneously by two certified therapists working in perfect harmony across both sides of your body. Double the touch provides profound sensory immersion and eliminates mental chattering within minutes.",
@@ -125,7 +125,7 @@ const faqs = [
   {
     question: "How much does a luxury spa session cost in Delhi?",
     answer:
-      "At Luxury Russian Spa outlets, introductory First Visit Offers start from ₹1499 for a 60-minute session. Regular outlet packages range from ₹2,499 to ₹4,999. In-room 5-star hotel visits start at ₹14,999 for 90 minutes with certified Russian therapists.",
+      "At Luxury Russian Spa outlets, introductory First Visit Offers start from ₹1,499 for a 60-minute session. Regular outlet packages range from ₹2,499 to ₹4,999. In-room 5-star hotel and home visits are ₹12,999 for 120 minutes with certified Russian therapists.",
   },
   {
     question: "Do all spa sessions in Delhi include a private shower?",
@@ -379,7 +379,7 @@ export default function BestSpaServicesBlogPage() {
                         <tr>
                           <td className="p-4 font-bold text-gray-900">Sandwich Massage (2 Therapists)</td>
                           <td className="p-4">60 Min</td>
-                          <td className="p-4 font-bold text-emerald-700">₹1,999</td>
+                          <td className="p-4 font-bold text-emerald-700">₹1,499</td>
                           <td className="p-4">₹3,999</td>
                         </tr>
                         <tr>
@@ -396,9 +396,9 @@ export default function BestSpaServicesBlogPage() {
                         </tr>
                         <tr>
                           <td className="p-4 font-bold text-gray-900">5-Star Hotel In-Room Session</td>
-                          <td className="p-4">90 Min</td>
-                          <td className="p-4 font-bold text-emerald-700">₹14,999</td>
-                          <td className="p-4">₹14,999</td>
+                          <td className="p-4">120 Min</td>
+                          <td className="p-4 font-bold text-emerald-700">₹12,999</td>
+                          <td className="p-4">₹12,999</td>
                         </tr>
                       </tbody>
                     </table>

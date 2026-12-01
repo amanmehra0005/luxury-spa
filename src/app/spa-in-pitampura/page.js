@@ -4,9 +4,9 @@ import locations from "../components/locations";
 const loc = locations["pitampura"];
 
 export const metadata = {
-  title: "Russian Spa in Pitampura | Best Body Massage From ₹1999",
+  title: "Russian Spa in Pitampura | Best Body Massage From ₹1499",
   description:
-    "Best spa in Pitampura for full body & body massage near NSP. Luxury spa Pitampura with certified therapists, hygienic private rooms. Book from ₹1999!",
+    "Best spa in Pitampura for full body & body massage near NSP. Luxury spa Pitampura with certified therapists, hygienic private rooms. Book from ₹1499!",
   keywords: [
     "spa in pitampura",
     "best spa in pitampura",
@@ -28,7 +28,7 @@ export const metadata = {
   openGraph: {
     title: "Best Spa in Pitampura - Luxury Body Massage Centre | Luxury Russian Spa",
     description:
-      "Best spa in Pitampura for full body & body massage near NSP. Luxury spa Pitampura with certified therapists, hygienic private rooms. Book from ₹1999!",
+      "Best spa in Pitampura for full body & body massage near NSP. Luxury spa Pitampura with certified therapists, hygienic private rooms. Book from ₹1499!",
     images: ["https://www.luxuryrussianspa.com/images/fpkdl.com_960_1758981956_female-masseur-preparing-bed-massage-session_23-2150461392.jpg"],
     type: "website",
     url: "https://www.luxuryrussianspa.com/spa-in-pitampura",

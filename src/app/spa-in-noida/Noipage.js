@@ -41,7 +41,7 @@ export const faqs = [
   {
     question: "How much does a body massage in Noida cost with you?",
     answer:
-      "A 60-minute body massage at our Noida spa starts at ₹1,999. Home and hotel sessions are ₹14,999 for 90 minutes, and our 120-minute 5-star package is ₹19,999. We confirm the price on WhatsApp before you book, and that's what you pay.",
+      "A 60-minute body massage at our Noida spa starts at ₹1,499, and our 120-minute 5-star hotel or home visit package is ₹12,999. We confirm the price on WhatsApp before you book, and that's what you pay.",
   },
   {
     question: "Can a therapist come to my home in Noida for a massage?",
@@ -157,7 +157,7 @@ const heroChips = [
 ];
 
 const quickFacts = [
-  { value: "₹1,999", label: "Starting Price", note: "60-minute body massage" },
+  { value: "₹1,499", label: "Starting Price", note: "60-minute body massage" },
   { value: "3", label: "Ways to Book", note: "Outlet, home or hotel" },
   { value: "60–120", label: "Minutes", note: "Pick your session" },
   { value: "₹0", label: "Hidden Charges", note: "Price fixed before you come" },
@@ -212,24 +212,24 @@ const hotels = [
 const pricingPlans = [
   {
     title: "Spa Outlet",
-    price: "₹1,999",
+    price: "₹1,499",
     period: "60 min",
     description: "At our Noida spa, near Sector 18",
     features: ["Oil, Cream or Dry Massage", "Private Room", "Quick Consultation", "Hot Shower After"],
     icon: Leaf,
   },
   {
-    title: "Home & Hotel Spa",
-    price: "₹14,999",
-    period: "90 min",
-    description: "At your home or hotel room in Noida",
-    features: ["Oil, Cream or Dry Massage", "Therapist brings towels & oils", "Complimentary Refreshments", "90 min Session"],
+    title: "Home Spa Visit",
+    price: "₹12,999",
+    period: "120 min",
+    description: "Delivered to your home anywhere in Noida",
+    features: ["Oil, Cream or Dry Massage", "Therapist brings towels & oils", "Complimentary Refreshments", "120 min Session"],
     icon: Home,
     popular: true,
   },
   {
     title: "5 Star Hotel Spa",
-    price: "₹19,999",
+    price: "₹12,999",
     period: "120 min",
     description: "Two full hours with an international therapist",
     features: ["International Therapists", "5-Star Property", "Aromatherapy Oils", "120 min Session"],
@@ -354,7 +354,7 @@ export default function Noipage() {
           <p className="mt-5 mx-auto max-w-2xl text-sm sm:text-base leading-relaxed text-white/85">
             Whether you work in Sector 62, live in Noida Extension or just spent the afternoon walking around the
             malls in Sector 18, you probably deserve an hour off your feet. Come to our spa near Sector 18, or stay
-            home and we&apos;ll send a therapist to you. A body massage starts at ₹1,999.
+            home and we&apos;ll send a therapist to you. A body massage starts at ₹1,499.
           </p>
 
           <div className="mt-8 flex flex-col sm:flex-row justify-center gap-4">

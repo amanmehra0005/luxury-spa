@@ -44,13 +44,13 @@ const serviceSchema = {
     alternateName: "Bengaluru",
   },
   offers: [
-    { "@type": "Offer", name: "Hotel Room Spa, 90 min", price: "14999", priceCurrency: "INR" },
-    { "@type": "Offer", name: "5 Star Hotel Spa, 120 min", price: "19999", priceCurrency: "INR" },
+    { "@type": "Offer", name: "Hotel Room Spa, 120 min", price: "12999", priceCurrency: "INR" },
+    { "@type": "Offer", name: "5 Star Hotel Spa, 120 min", price: "12999", priceCurrency: "INR" },
   ],
 };
 
 export const metadata = {
-  title: "Russian Spa in Bangalore | Luxury Home & Hotel Visits ₹1999",
+  title: "Russian Spa in Bangalore | Luxury Home & Hotel Visits ₹1499",
   description:
     "Luxury spa in Bangalore that comes to you. Full body, Thai & B2B massage at your home or hotel in Koramangala, Indiranagar, Whitefield & more. Book on WhatsApp.",
   keywords: [

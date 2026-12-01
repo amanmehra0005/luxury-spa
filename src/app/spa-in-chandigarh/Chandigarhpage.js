@@ -34,7 +34,7 @@ export const faqs = [
   {
     question: "What is the full body massage price in Chandigarh?",
     answer:
-      "A 90-minute massage in your hotel room is ₹14,999, and our 120-minute 5-star package with an international therapist is ₹19,999. For a massage at home, the price depends on your sector and how long you'd like, so we confirm it on WhatsApp first. Ask for today's offer while you're at it.",
+      "Our 120-minute hotel room and 5-star package with an international therapist is ₹12,999. For a massage at home, the price depends on your sector and how long you'd like, so we confirm it on WhatsApp first. Ask for today's offer while you're at it.",
   },
   {
     question: "Do you come to Sector 35, Sector 8 and Sector 17?",
@@ -183,16 +183,16 @@ const pricingPlans = [
   },
   {
     title: "Hotel Room Spa",
-    price: "₹14,999",
-    period: "90 min",
+    price: "₹12,999",
+    period: "120 min",
     description: "In your room at a Chandigarh hotel",
-    features: ["Oil, Cream or Dry Massage", "Private Session", "Complimentary Refreshments", "90 min Session"],
+    features: ["Oil, Cream or Dry Massage", "Private Session", "Complimentary Refreshments", "120 min Session"],
     icon: Hotel,
     popular: true,
   },
   {
     title: "5 Star Hotel Spa",
-    price: "₹19,999",
+    price: "₹12,999",
     period: "120 min",
     description: "Two full hours with an international therapist",
     features: ["International Therapists", "5-Star Property", "Aromatherapy Oils", "120 min Session"],

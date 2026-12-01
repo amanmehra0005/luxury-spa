@@ -20,7 +20,7 @@ const blocks = [
         Indian and international therapists will suggest what actually helps. Most guests go for a full body massage or a
         B2B massage. Coming with your partner? Our{" "}
         <a href="/couple-massage" className={linkClass}>couples massage in Delhi</a> lets you both unwind in
-        the same room. Sessions start at ₹1,999, and if you&apos;d rather not travel, we can come to your hotel room or
+        the same room. Sessions start at ₹1,499, and if you&apos;d rather not travel, we can come to your hotel room or
         home.
       </>,
     ],

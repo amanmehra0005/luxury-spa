@@ -431,7 +431,9 @@ export default function Aeropage() {
             ))}
           </ul>
           <p className="mt-8 text-center text-sm text-bodycolor">
-            Looking for other specialty sessions? See every option on our <a href="/massage-in-delhi" className={linkClass}>massage in Delhi</a> page.
+            Looking for other specialty sessions? Explore our dedicated{" "}
+            <a href="/full-body-massage-in-aerocity" className={linkClass}>full body massage in Aerocity</a> guide or see every option on our{" "}
+            <a href="/massage-in-delhi" className={linkClass}>massage in Delhi</a> page.
           </p>
         </div>
       </section>

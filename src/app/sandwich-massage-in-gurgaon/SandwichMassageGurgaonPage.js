@@ -61,20 +61,20 @@ const processSteps = [
 ];
 
 const pricingPlans = [
-  { title: "Sandwich Outlet", price: "₹2999", desc: "A synchronized two-therapist session at our Gurgaon outlet, close to Cyber Hub.", features: ["Two Therapists", "Oil or Cream Massage", "Private Room", "60 min Session"], icon: <FaSpa className="text-amber-500" />, highlight: false, badge: "Starter" },
-  { title: "Home Sandwich Spa", price: "₹18000", desc: "The same two-therapist experience delivered to your home anywhere in Gurgaon.", features: ["Two Therapists", "Private Setting", "Aromatherapy Add-on", "90 min Session"], icon: <FaHotel className="text-amber-500" />, highlight: true, badge: "Most Popular" },
-  { title: "5 Star Hotel Sandwich Spa", price: "₹25000", desc: "A longer, indulgent sandwich session at your Gurgaon hotel with added treatments.", features: ["Foreign Therapists", "Private Suite", "Facial Add-on", "120 min Session"], icon: <FaCrown className="text-amber-500" />, highlight: false, badge: "Luxury" },
+  { title: "Sandwich Outlet", price: "₹1,499", desc: "A synchronized two-therapist session at our Gurgaon outlet, close to Cyber Hub.", features: ["Two Therapists", "Oil or Cream Massage", "Private Room", "60 min Session"], icon: <FaSpa className="text-amber-500" />, highlight: false, badge: "Starter" },
+  { title: "Home Sandwich Spa", price: "₹12,999", desc: "The same two-therapist experience delivered to your home anywhere in Gurgaon.", features: ["Two Therapists", "Private Setting", "Aromatherapy Add-on", "120 min Session"], icon: <FaHotel className="text-amber-500" />, highlight: true, badge: "Most Popular" },
+  { title: "5 Star Hotel Sandwich Spa", price: "₹12,999", desc: "A longer, indulgent sandwich session at your Gurgaon hotel with added treatments.", features: ["Foreign Therapists", "Private Suite", "Facial Add-on", "120 min Session"], icon: <FaCrown className="text-amber-500" />, highlight: false, badge: "Luxury" },
 ];
 
 const faqs = [
-  { question: "What is the first visit offer for sandwich massage in Gurgaon?", answer: "Our sandwich massage in Gurgaon starts at ₹2999 for a first-visit session at our outlet, close to Cyber Hub." },
+  { question: "What is the first visit offer for sandwich massage in Gurgaon?", answer: "Our sandwich massage in Gurgaon starts at ₹1,499 for a first-visit session at our outlet, close to Cyber Hub." },
   { question: "What exactly is a sandwich massage?", answer: "A sandwich massage involves two therapists working in sync on both sides of your body at once, delivering deeper, more layered relaxation than a single-therapist session." },
   { question: "Is your sandwich massage spa near Cyber Hub or MG Road?", answer: "Yes, our Gurgaon outlet is a short drive from Cyber Hub, MG Road, and Golf Course Road, making it an easy stop after work." },
   { question: "Do you have Russian or other foreign therapists for sandwich massage in Gurgaon?", answer: "Yes, our Russian, Thai, and Uzbek therapists are available for sandwich sessions alongside our experienced Indian staff, from ₹2,800 per therapist depending on the package." },
   { question: "Can I book a night sandwich massage appointment in Gurgaon?", answer: "Yes, evening and night appointments can be booked in advance through our 24/7 WhatsApp and Telegram help desk." },
   { question: "Do you offer home sandwich massage near Gurgaon?", answer: "Yes, alongside our outlet, we send two therapists to your home anywhere in and around Gurgaon for the same synchronized experience." },
   { question: "Is sandwich massage worth trying if I've never had one?", answer: "Most first-timers say it's noticeably different from a standard massage — the coordinated, two-therapist technique is worth trying at least once." },
-  { question: "How much does a sandwich massage cost in Gurgaon?", answer: "A sandwich massage at our Gurgaon outlet starts from ₹2999 for the first visit. Home and hotel packages start from ₹18,000 depending on duration." },
+  { question: "How much does a sandwich massage cost in Gurgaon?", answer: "A sandwich massage at our Gurgaon outlet starts from ₹1,499. Home and 5-star hotel packages are ₹12,999 for a 120-minute session." },
 ];
 
 export default function SandwichMassageGurgaonPage() {
@@ -94,7 +94,7 @@ export default function SandwichMassageGurgaonPage() {
               Sandwich Massage in <span className="text-amber-700">Gurgaon</span> Near Cyber Hub
             </h1>
             <p className="mt-4 max-w-2xl text-lg leading-relaxed text-gray-700">
-              Our sandwich massage in Gurgaon brings a genuinely different kind of relaxation to the city's corporate district — two therapists working in sync, minutes from Cyber Hub and MG Road. First visit from ₹2999.
+              Our sandwich massage in Gurgaon brings a genuinely different kind of relaxation to the city's corporate district — two therapists working in sync, minutes from Cyber Hub and MG Road. First visit from ₹1,499.
             </p>
             <div className="mt-6 flex flex-wrap gap-3">
               <a href="https://wa.me/919990193385?text=Hi!%20How%20can%20I%20book%20an%20appointment%20at%20your%205-star%20hotel%20spa%20outlets%3A%20The%20Suryaa%20(NFC)%2C%20The%20Park%20(CP)%20or%20Novotel%20(Aerocity)%3F%20Please%20send%20me%20today%27s%20offer." className="inline-flex items-center gap-2 rounded-full bg-amber-600 px-6 py-3 font-semibold text-white shadow-lg transition hover:bg-amber-700">
@@ -121,7 +121,7 @@ export default function SandwichMassageGurgaonPage() {
             </div>
             <div className="absolute -bottom-5 -left-5 rounded-2xl border border-amber-200 bg-white/95 px-4 py-3 shadow-lg">
               <p className="text-sm text-gray-600">Starting from</p>
-              <p className="font-semibold text-amber-700">₹2999 first visit</p>
+              <p className="font-semibold text-amber-700">₹1,499 first visit</p>
             </div>
           </div>
         </div>
@@ -164,7 +164,7 @@ export default function SandwichMassageGurgaonPage() {
                 <div className="mb-3 flex h-11 w-11 items-center justify-center rounded-xl bg-amber-50 text-xl text-amber-600"><FaHandSparkles /></div>
                 <h3 className="text-lg font-semibold text-[#1f1a17]">Close to Cyber Hub</h3>
                 <p className="mt-2 leading-relaxed text-gray-600">
-                  A short drive from Cyber Hub, MG Road, Golf Course Road, and Udyog Vihar. First visit from ₹2999, home and hotel spa available.
+                  A short drive from Cyber Hub, MG Road, Golf Course Road, and Udyog Vihar. First visit from ₹1,499, home and hotel spa available.
                 </p>
               </div>
 

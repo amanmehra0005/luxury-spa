@@ -606,7 +606,7 @@ View All Services
                           <div className="flex justify-between items-start">
                             <h3 className="text-2xl font-serif font-bold text-stone-800">Premium Body Spa</h3>
                             <div className="bg-amber-100 text-amber-800 px-3 py-1 rounded-full">
-                              <span className="font-bold">₹1999</span> First Visit
+                              <span className="font-bold">₹1,499</span> First Visit
                             </div>
                           </div>
                           

@@ -7,7 +7,7 @@ export const metadata = {
   // Informational guide: kept off "Sandwich Massage in Delhi" so it doesn't compete with the /sandwich-massage service page.
   title: "What Is Sandwich Massage? Steps, Benefits & Price (2026)",
   description:
-    "Everything about sandwich massage in Delhi: what to expect, 2-therapist synchronized process, benefits & transparent pricing from ₹1999. Book top Delhi spas on WhatsApp!",
+    "Everything about sandwich massage in Delhi: what to expect, 2-therapist synchronized process, benefits & transparent pricing from ₹1,499. Book top Delhi spas on WhatsApp!",
   keywords: ["what is sandwich massage", "what is sandwich massage in spa", "sandwich massage process", "sandwich massage meaning", "sandwich spa", "sandwich massage guide", "first sandwich massage", "sandwich massage in delhi"],
   alternates: {
     canonical:
@@ -61,7 +61,7 @@ const faqs = [
   {
     question: "How much does a sandwich massage cost in Delhi?",
     answer:
-      "At our Delhi outlets a sandwich massage starts at ₹1,999. Home and hotel sessions are ₹14,999 for 90 minutes. We always confirm the exact price on WhatsApp before you book.",
+      "At our Delhi outlets a sandwich massage starts at ₹1,499, and home or 5-star hotel sessions are ₹12,999 for 120 minutes. We always confirm the exact price on WhatsApp before you book.",
   },
   {
     question: "How long does a sandwich massage take?",
@@ -205,7 +205,7 @@ export default function SandwichMassageDelhiPage() {
                     A sandwich massage is an authentic synchronized full-body massage performed by two certified therapists at the same time, working harmoniously on both sides of your body. It creates a deep sensory disconnect from stress and releases double the tension in a single 60 to 90-minute session.
                   </p>
                   <p className="mt-3 text-sm text-stone-200">
-                    Available across our luxury Delhi outlets in <strong>Aerocity, South Delhi (Lajpat Nagar, Greater Kailash), Connaught Place, and West Delhi</strong> starting from ₹1,999. Includes private VIP room and attached hot shower.
+                    Available across our luxury Delhi outlets in <strong>Aerocity, South Delhi (Lajpat Nagar, Greater Kailash), Connaught Place, and West Delhi</strong> starting from ₹1,499. Includes private VIP room and attached hot shower.
                   </p>
                   <div className="mt-6 flex flex-col gap-3 sm:flex-row">
                     <a

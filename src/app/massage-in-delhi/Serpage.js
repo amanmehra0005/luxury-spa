@@ -37,7 +37,7 @@ export const faqs = [
   {
     question: "What is the full body massage price in Delhi?",
     answer:
-      "A 60-minute full body massage at our outlets starts at ₹1,999. If you want longer, 90 minutes in a hotel suite is ₹14,999 and our 120-minute 5-star package is ₹19,999. We'll confirm the price on WhatsApp before you come.",
+      "A 60-minute full body massage at our outlets starts at ₹1,499, and our 120-minute 5-star hotel or in-room home package is ₹12,999. We'll confirm the price on WhatsApp before you come.",
   },
   {
     question: "Do you have a home massage service in Delhi?",
@@ -95,7 +95,7 @@ const outletCircles = [
 const quickFacts = [
   { value: "10+", label: "Massage Styles", note: "One price list" },
   { value: "60–120", label: "Minutes", note: "Pick your session" },
-  { value: "₹1,999", label: "Starting Price", note: "No hidden charges" },
+  { value: "₹1,499", label: "Starting Price", note: "No hidden charges" },
   { value: "24+", label: "Outlets", note: "Across Delhi NCR" },
 ];
 
@@ -223,24 +223,24 @@ const homePoints = [
 const pricingPlans = [
   {
     title: "Spa Outlet",
-    price: "₹1,999",
+    price: "₹1,499",
     period: "60 min",
     description: "What most people book, and what first-timers pay",
     features: ["Oil, Cream or Dry Massage", "Private Room", "Quick Consultation", "Hot Shower After"],
     icon: Leaf,
   },
   {
-    title: "Hotel Outlet",
-    price: "₹14,999",
-    period: "90 min",
-    description: "90 minutes in a private hotel suite",
-    features: ["Oil, Cream or Dry Massage", "Private Suite", "Complimentary Refreshments", "90 min Session"],
-    icon: Hotel,
+    title: "Home Spa Visit",
+    price: "₹12,999",
+    period: "120 min",
+    description: "120 minutes in the comfort of your home",
+    features: ["Therapist Comes to You", "Fresh Linen & Warm Oils", "Complimentary Refreshments", "120 min Session"],
+    icon: Home,
     popular: true,
   },
   {
     title: "5 Star Hotel Spa",
-    price: "₹19,999",
+    price: "₹12,999",
     period: "120 min",
     description: "Two full hours with international therapists",
     features: ["International Therapists", "5-Star Property", "Aromatherapy Oils", "120 min Session"],
@@ -343,7 +343,7 @@ export default function Serpage() {
 
           <p className="mt-5 font-title text-lg sm:text-2xl text-white">
             Spa Outlets <span className="text-secondary" aria-hidden="true">·</span> Home &amp; Hotel Visits{" "}
-            <span className="text-secondary" aria-hidden="true">·</span> From ₹1,999
+            <span className="text-secondary" aria-hidden="true">·</span> From ₹1,499
           </p>
 
           <p className="mt-5 mx-auto max-w-2xl text-sm sm:text-base leading-relaxed text-white/85">
@@ -539,10 +539,10 @@ export default function Serpage() {
             <Gift className="size-4" /> First Visit Offer
           </span>
           <h2 id="service-offer-title" className="mt-5 font-title text-3xl font-bold text-white sm:text-5xl">
-            Your First Full Body Massage at <span className="text-secondary">₹1,999</span>
+            Your First Full Body Massage at <span className="text-secondary">₹1,499</span>
           </h2>
           <p className="mx-auto mt-4 max-w-xl text-sm leading-relaxed text-white/80 md:text-base">
-            Never been to us before? Your first 60-minute full body massage at any outlet is ₹1,999. Say
+            Never been to us before? Your first 60-minute full body massage at any outlet is ₹1,499. Say
             &quot;first visit&quot; when you message us and we&apos;ll take care of the rest.
           </p>
           <div className="mt-8 flex flex-col sm:flex-row justify-center gap-4">

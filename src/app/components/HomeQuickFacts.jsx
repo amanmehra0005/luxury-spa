@@ -3,7 +3,7 @@ import { BadgeIndianRupee, Clock, MapPin, ShieldCheck } from "lucide-react";
 // Overlaps the bottom of the home hero. Only facts already stated elsewhere on the site.
 const facts = [
   { icon: MapPin, value: "24+", label: "Outlets", note: "Across Delhi NCR", href: "/outlets" },
-  { icon: BadgeIndianRupee, value: "₹1,999", label: "Starting Price", note: "Same at every outlet", href: "/spa-price-in-delhi" },
+  { icon: BadgeIndianRupee, value: "₹1,499", label: "Starting Price", note: "Same at every outlet", href: "/spa-price-in-delhi" },
   { icon: Clock, value: "24/7", label: "Bookings", note: "Message us any time", href: "#book" },
   { icon: ShieldCheck, value: "100%", label: "Private Rooms", note: "Every single session", href: "/gallery" },
 ];

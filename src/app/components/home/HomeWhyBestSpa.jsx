@@ -128,7 +128,6 @@ export default function HomeWhyBestSpa() {
                   alt={card.title}
                   width={68}
                   height={68}
-                  unoptimized
                   className="max-h-16 w-auto object-contain transition-transform duration-300 group-hover:scale-105"
                 />
               </div>

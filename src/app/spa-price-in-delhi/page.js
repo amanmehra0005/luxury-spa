@@ -78,9 +78,9 @@ const priceSchema = {
 };
 
 export const metadata = {
-  title: "Spa Price in Delhi (2026): Russian Spa & Massage Rates From ₹1499",
+  title: "Spa Price in Delhi (2026) | Russian & Massage Rates From ₹1499",
   description:
-    "Check complete 2026 spa price in Delhi. Russian spa price, full body massage, B2B & Thai massage rates from ₹1499 at outlet & ₹12,999 in 5-star hotel suite. Attached hot shower, zero advance payment. Book on WhatsApp!",
+    "Check 2026 spa price in Delhi. Russian spa, full body, B2B & Thai massage from ₹1499 at outlets or ₹12,999 in 5-star suites. Zero advance. Book on WhatsApp!",
   keywords: [
     "spa price in delhi",
     "russian spa price in delhi",

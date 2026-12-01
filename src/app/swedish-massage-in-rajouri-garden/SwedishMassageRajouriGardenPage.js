@@ -61,20 +61,20 @@ const processSteps = [
 ];
 
 const pricingPlans = [
-  { title: "Swedish Outlet", price: "₹1999", desc: "A relaxing first session at our Rajouri Garden outlet, close to City Square Mall.", features: ["Gliding Stroke Technique", "Light-Medium Pressure", "Warm Oil Massage", "60 min Session"], icon: <FaSpa className="text-amber-500" />, highlight: false, badge: "Starter" },
-  { title: "Home Swedish Spa", price: "₹14999", desc: "The same gentle technique delivered to your home anywhere near Rajouri Garden.", features: ["Full Body Technique", "Private Setting", "Aromatherapy Add-on", "90 min Session"], icon: <FaHotel className="text-amber-500" />, highlight: true, badge: "Most Popular" },
-  { title: "5 Star Hotel Swedish Spa", price: "₹19999", desc: "A longer, more indulgent Swedish session at your hotel with added treatments.", features: ["Foreign Therapist", "Private Suite", "Facial Add-on", "120 min Session"], icon: <FaCrown className="text-amber-500" />, highlight: false, badge: "Luxury" },
+  { title: "Swedish Outlet", price: "₹1,499", desc: "A relaxing first session at our Rajouri Garden outlet, close to City Square Mall.", features: ["Gliding Stroke Technique", "Light-Medium Pressure", "Warm Oil Massage", "60 min Session"], icon: <FaSpa className="text-amber-500" />, highlight: false, badge: "Starter" },
+  { title: "Home Swedish Spa", price: "₹12,999", desc: "The same gentle technique delivered to your home anywhere near Rajouri Garden.", features: ["Full Body Technique", "Private Setting", "Aromatherapy Add-on", "120 min Session"], icon: <FaHotel className="text-amber-500" />, highlight: true, badge: "Most Popular" },
+  { title: "5 Star Hotel Swedish Spa", price: "₹12,999", desc: "A longer, more indulgent Swedish session at your hotel with added treatments.", features: ["Foreign Therapist", "Private Suite", "Facial Add-on", "120 min Session"], icon: <FaCrown className="text-amber-500" />, highlight: false, badge: "Luxury" },
 ];
 
 const faqs = [
-  { question: "What is the first visit offer for Swedish massage in Rajouri Garden?", answer: "Our Swedish massage in Rajouri Garden starts at just ₹1999 for a first-visit outlet session, close to City Square Mall." },
+  { question: "What is the first visit offer for Swedish massage in Rajouri Garden?", answer: "Our Swedish massage in Rajouri Garden starts at just ₹1,499 for a first-visit outlet session, close to City Square Mall." },
   { question: "Is your Swedish massage spa near Rajouri Garden Metro Station?", answer: "Yes, our outlet is a short walk from Rajouri Garden Metro Station on the Blue Line, easy to reach from City Square Mall, Tagore Garden, and Subhash Nagar." },
   { question: "Is Swedish massage painful?", answer: "No, Swedish massage is designed to be gentle and soothing rather than painful. Pressure stays light to medium throughout the session." },
   { question: "How is Swedish massage different from deep tissue massage?", answer: "Swedish massage uses lighter, flowing strokes mainly for relaxation, while deep tissue uses slower, firmer pressure to target chronic muscle knots." },
   { question: "Do you have Russian or other foreign therapists trained in Swedish technique?", answer: "Yes, our Russian, Thai, and Uzbek therapists are trained in Swedish technique alongside our experienced Indian staff, with sessions available from ₹2,800." },
   { question: "Can I book a night Swedish massage appointment in Rajouri Garden?", answer: "Yes, evening and night appointments can be booked in advance through our 24/7 WhatsApp and Telegram help desk." },
   { question: "Do you offer home Swedish massage near Rajouri Garden?", answer: "Yes, alongside our outlet, we send a therapist to your home anywhere in and around Rajouri Garden for the same gentle technique." },
-  { question: "How much does a Swedish massage cost in Rajouri Garden?", answer: "A Swedish massage at our Rajouri Garden outlet starts from ₹1999 for the first visit. Home and hotel packages start from ₹14,999 depending on duration." },
+  { question: "How much does a Swedish massage cost in Rajouri Garden?", answer: "A Swedish massage at our Rajouri Garden outlet starts from ₹1,499. Home and 5-star hotel packages are ₹12,999 for a 120-minute session." },
 ];
 
 export default function SwedishMassageRajouriGardenPage() {
@@ -94,7 +94,7 @@ export default function SwedishMassageRajouriGardenPage() {
               Swedish Massage in <span className="text-amber-700">Rajouri Garden</span> Near City Square Mall
             </h1>
             <p className="mt-4 max-w-2xl text-lg leading-relaxed text-gray-700">
-              Our Swedish massage in Rajouri Garden brings gentle, genuine relaxation to West Delhi's busiest shopping district — a short walk from Rajouri Garden Metro Station and City Square Mall, performed by certified therapists. First visit from ₹1999.
+              Our Swedish massage in Rajouri Garden brings gentle, genuine relaxation to West Delhi's busiest shopping district — a short walk from Rajouri Garden Metro Station and City Square Mall, performed by certified therapists. First visit from ₹1,499.
             </p>
             <div className="mt-6 flex flex-wrap gap-3">
               <a href="https://wa.me/919990193385?text=Hi!%20How%20can%20I%20book%20an%20appointment%20at%20your%205-star%20hotel%20spa%20outlets%3A%20The%20Suryaa%20(NFC)%2C%20The%20Park%20(CP)%20or%20Novotel%20(Aerocity)%3F%20Please%20send%20me%20today%27s%20offer." className="inline-flex items-center gap-2 rounded-full bg-amber-600 px-6 py-3 font-semibold text-white shadow-lg transition hover:bg-amber-700">
@@ -121,7 +121,7 @@ export default function SwedishMassageRajouriGardenPage() {
             </div>
             <div className="absolute -bottom-5 -left-5 rounded-2xl border border-amber-200 bg-white/95 px-4 py-3 shadow-lg">
               <p className="text-sm text-gray-600">Starting from</p>
-              <p className="font-semibold text-amber-700">₹1999 first visit</p>
+              <p className="font-semibold text-amber-700">₹1,499 first visit</p>
             </div>
           </div>
         </div>
@@ -170,7 +170,7 @@ export default function SwedishMassageRajouriGardenPage() {
                 <div className="mb-3 flex h-11 w-11 items-center justify-center rounded-xl bg-amber-50 text-xl text-amber-600"><FaHandSparkles /></div>
                 <h3 className="text-lg font-semibold text-[#1f1a17]">Close to Rajouri Garden Metro</h3>
                 <p className="mt-2 leading-relaxed text-gray-600">
-                  Easy to reach from City Square Mall, Tagore Garden, and Subhash Nagar. First visit from ₹1999, home and hotel options too.
+                  Easy to reach from City Square Mall, Tagore Garden, and Subhash Nagar. First visit from ₹1,499, home and hotel options too.
                 </p>
               </div>
 

@@ -96,7 +96,7 @@ export default function HomePricingSection() {
                 <div className="my-4 border-t border-gray-300/80 w-4/5 mx-auto" />
 
                 <div className="text-2xl sm:text-3xl font-bold">
-                  <span className="text-[#9c5232]">₹14999</span>
+                  <span className="text-[#9c5232]">₹12,999</span>
                   <span className="text-[#3b4b59] font-title text-xl sm:text-2xl font-semibold">/Session</span>
                 </div>
 

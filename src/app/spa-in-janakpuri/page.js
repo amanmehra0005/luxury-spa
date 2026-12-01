@@ -4,7 +4,7 @@ import locations from "../components/locations";
 const loc = locations["janakpuri"];
 
 export const metadata = {
-  title: "Russian Spa in Janakpuri | Best Body Massage From ₹1999",
+  title: "Russian Spa in Janakpuri | Best Body Massage From ₹1499",
   description:
     "Spa in Janakpuri for full body, deep tissue & couple massage near Janakpuri West Metro. Certified therapists, hygienic private rooms. Book today!",
   keywords: [

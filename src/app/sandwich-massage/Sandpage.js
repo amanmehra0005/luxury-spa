@@ -36,7 +36,7 @@ export const faqs = [
   {
     question: "How much does a sandwich massage cost in Delhi?",
     answer:
-      "At our outlets, a sandwich massage starts at ₹1,999 for 60 minutes. A 90-minute session in a hotel suite is ₹14,999, and the 120-minute 5-star package with foreign therapists is ₹19,999. We confirm the price on WhatsApp before you come, so there are no surprises.",
+      "At our outlets, a sandwich massage starts at ₹1,499 for 60 minutes, and our 120-minute 5-star hotel or in-room home package with foreign therapists is ₹12,999. We confirm the price on WhatsApp before you come, so there are no surprises.",
   },
   {
     question: "Where can I find a sandwich massage near me in Delhi?",
@@ -77,7 +77,7 @@ const heroChips = [
 const quickFacts = [
   { value: "2", label: "Therapists", note: "Working together" },
   { value: "60–120", label: "Minutes", note: "Pick your session" },
-  { value: "₹1,999", label: "Starting Price", note: "No hidden charges" },
+  { value: "₹1,499", label: "Starting Price", note: "No hidden charges" },
   { value: "24+", label: "Outlets", note: "Across Delhi NCR" },
 ];
 
@@ -170,24 +170,24 @@ const idealFor = [
 const pricingPlans = [
   {
     title: "Spa Outlet",
-    price: "₹1,999",
+    price: "₹1,499",
     period: "60 min",
     description: "A good place to start for your first sandwich massage",
     features: ["Oil, Cream or Dry Massage", "Two Therapists", "Private Room", "Quick Consultation", "Shower After"],
     icon: Leaf,
   },
   {
-    title: "Hotel Outlet",
-    price: "₹14,999",
-    period: "90 min",
-    description: "A longer session in a hotel suite",
-    features: ["Oil, Cream or Dry Massage", "Two Therapists", "Private Suite", "Complimentary Refreshments", "90 min Session"],
+    title: "Home Spa Visit",
+    price: "₹12,999",
+    period: "120 min",
+    description: "A longer 120-minute session delivered to your home",
+    features: ["Oil, Cream or Dry Massage", "Two Therapists", "Private Suite Setup", "Complimentary Refreshments", "120 min Session"],
     icon: Hotel,
     popular: true,
   },
   {
     title: "5 Star Hotel Spa",
-    price: "₹19,999",
+    price: "₹12,999",
     period: "120 min",
     description: "The full experience with foreign therapists",
     features: ["Foreign Therapists", "5-Star Property", "Private Suite", "Aromatherapy Oils", "120 min Session"],
@@ -262,6 +262,7 @@ const related = [
 const guides = [
   { title: "Health Benefits of Sandwich Massage", href: "/health-benefits-of-sandwich-massage" },
   { title: "What Is a Sandwich Massage? Process & What to Expect", href: "/blog/first-sandwich-massage-what-to-expect" },
+  { title: "Sandwich Massage in Gurgaon", href: "/sandwich-massage-in-gurgaon" },
 ];
 
 const testimonials = [
@@ -345,7 +346,7 @@ export default function Sandpage() {
 
           <p className="mt-5 font-title text-lg sm:text-2xl text-white">
             Two Therapists <span className="text-secondary" aria-hidden="true">·</span> One Session{" "}
-            <span className="text-secondary" aria-hidden="true">·</span> From ₹1,999
+            <span className="text-secondary" aria-hidden="true">·</span> From ₹1,499
           </p>
 
           <p className="mt-5 mx-auto max-w-2xl text-sm sm:text-base leading-relaxed text-white/85">

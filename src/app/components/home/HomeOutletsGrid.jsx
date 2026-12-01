@@ -113,7 +113,6 @@ export default function HomeOutletsGrid() {
                     src={hotel.image}
                     alt={`${hotel.name} - 5 Star Russian Spa Outlet in Delhi`}
                     fill
-                    unoptimized
                     sizes="(max-width: 640px) 100vw, 160px"
                     className="object-cover object-center transition-transform duration-500 group-hover:scale-105"
                   />

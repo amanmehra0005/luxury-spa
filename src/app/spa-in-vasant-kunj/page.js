@@ -4,9 +4,9 @@ import locations from "../components/locations";
 const loc = locations["vasant-kunj"];
 
 export const metadata = {
-  title: "Russian Spa in Vasant Kunj | Luxury Body Massage From ₹1999",
+  title: "Russian Spa in Vasant Kunj | Luxury Body Massage From ₹1499",
   description:
-    "Spa in Vasant Kunj for full body, deep tissue & couple massage near Ambience Mall. Certified therapists, hygienic rooms. Book from ₹1999 today!",
+    "Spa in Vasant Kunj for full body, deep tissue & couple massage near Ambience Mall. Certified therapists, hygienic rooms. Book from ₹1499 today!",
   keywords: [
     "spa in vasant kunj",
     "massage in vasant kunj",
@@ -26,7 +26,7 @@ export const metadata = {
   openGraph: {
     title: "Spa in Vasant Kunj - Luxury Full Body Massage | Luxury Russian Spa",
     description:
-      "Spa in Vasant Kunj for full body, deep tissue & couple massage near Ambience Mall. Certified therapists, hygienic rooms. Book from ₹1999 today!",
+      "Spa in Vasant Kunj for full body, deep tissue & couple massage near Ambience Mall. Certified therapists, hygienic rooms. Book from ₹1499 today!",
     images: ["https://www.luxuryrussianspa.com/images/pexels-olly-3673941.jpg"],
     type: "website",
     url: "https://www.luxuryrussianspa.com/spa-in-vasant-kunj",

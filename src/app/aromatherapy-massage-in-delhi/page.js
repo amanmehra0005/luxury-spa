@@ -6,9 +6,9 @@ const PAGE_URL = "https://www.luxuryrussianspa.com/aromatherapy-massage-in-delhi
 const IMAGE_URL = `https://www.luxuryrussianspa.com/images/gallery/${svc.hero}-lg.webp`;
 
 export const metadata = {
-  title: "Aromatherapy Massage in Delhi | Essential Oil Spa From ₹1999",
+  title: "Aromatherapy Massage in Delhi | Essential Oil Spa From ₹1499",
   description:
-    "Aromatherapy massage in Delhi with lavender, lemongrass or eucalyptus oils you choose. Gentle, calming, 24+ outlets or at home. ₹1,999 for 60 min.",
+    "Aromatherapy massage in Delhi with lavender, lemongrass or eucalyptus oils you choose. Gentle, calming, 24+ outlets or at home. ₹1,499 for 60 min.",
   keywords: [
     "aromatherapy massage in delhi",
     "aromatherapy massage near me",
@@ -24,8 +24,8 @@ export const metadata = {
     canonical: PAGE_URL,
   },
   openGraph: {
-    title: "Aromatherapy Massage in Delhi - Essential Oils | ₹1999",
-    description: "Aromatherapy massage in Delhi with lavender, lemongrass or eucalyptus oils you choose. Gentle, calming, 24+ outlets or at home. ₹1,999 for 60 min.",
+    title: "Aromatherapy Massage in Delhi - Essential Oils | ₹1499",
+    description: "Aromatherapy massage in Delhi with lavender, lemongrass or eucalyptus oils you choose. Gentle, calming, 24+ outlets or at home. ₹1,499 for 60 min.",
     url: PAGE_URL,
     siteName: "Luxury Russian Spa",
     images: [{ url: IMAGE_URL, alt: svc.heroAlt }],
@@ -33,8 +33,8 @@ export const metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Aromatherapy Massage in Delhi - Essential Oils | ₹1999",
-    description: "Aromatherapy massage in Delhi with lavender, lemongrass or eucalyptus oils you choose. Gentle, calming, 24+ outlets or at home. ₹1,999 for 60 min.",
+    title: "Aromatherapy Massage in Delhi - Essential Oils | ₹1499",
+    description: "Aromatherapy massage in Delhi with lavender, lemongrass or eucalyptus oils you choose. Gentle, calming, 24+ outlets or at home. ₹1,499 for 60 min.",
     images: [IMAGE_URL],
   },
 };

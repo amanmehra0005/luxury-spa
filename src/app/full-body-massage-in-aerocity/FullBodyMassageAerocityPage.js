@@ -78,20 +78,20 @@ const processSteps = [
 ];
 
 const pricingPlans = [
-  { title: "Full Body Outlet", price: "₹1999", desc: "A complete session at our Aerocity outlet, close to Terminal 3.", features: ["Full Body Technique", "Oil or Cream Massage", "Private Room", "60 min Session"], icon: <FaSpa className="text-amber-500" />, highlight: false, badge: "Starter" },
-  { title: "Hotel Spa", price: "₹19999", desc: "Delivered straight to your Aerocity hotel room — ideal for layovers and business trips.", features: ["5 Star Property", "Private Suite", "Foreign Therapist", "120 min Session"], icon: <FaHotel className="text-amber-500" />, highlight: true, badge: "Most Popular" },
-  { title: "Home Spa", price: "₹14999", desc: "The same full body technique at a home or serviced apartment near Aerocity.", features: ["Full Body Massage", "Aromatherapy", "Private Setting", "90 min Session"], icon: <FaCrown className="text-amber-500" />, highlight: false, badge: "Flexible" },
+  { title: "Full Body Outlet", price: "₹1,499", desc: "A complete session at our Aerocity outlet, close to Terminal 3.", features: ["Full Body Technique", "Oil or Cream Massage", "Private Room", "60 min Session"], icon: <FaSpa className="text-amber-500" />, highlight: false, badge: "Starter" },
+  { title: "Hotel Spa", price: "₹12,999", desc: "Delivered straight to your Aerocity hotel room — ideal for layovers and business trips.", features: ["5 Star Property", "Private Suite", "Foreign Therapist", "120 min Session"], icon: <FaHotel className="text-amber-500" />, highlight: true, badge: "Most Popular" },
+  { title: "Home Spa", price: "₹12,999", desc: "The same full body technique at a home or serviced apartment near Aerocity.", features: ["Full Body Massage", "Aromatherapy", "Private Setting", "120 min Session"], icon: <FaCrown className="text-amber-500" />, highlight: false, badge: "Flexible" },
 ];
 
 const faqs = [
-  { question: "What is the first visit offer for full body massage in Aerocity?", answer: "Our full body massage in Aerocity starts at just ₹1999 for a first-visit outlet session, minutes from IGI Airport Terminal 3." },
+  { question: "What is the first visit offer for full body massage in Aerocity?", answer: "Our full body massage in Aerocity starts at just ₹1,499 for a first-visit outlet session, minutes from IGI Airport Terminal 3." },
   { question: "Can I book a full body massage before my flight?", answer: "Yes, our Aerocity outlet is a few minutes from Terminal 3, and we take same-day bookings depending on availability — message us as early as you can." },
   { question: "Do you offer hotel spa for full body massage at Aerocity hotels?", answer: "Yes, hotel spa is one of our most requested services here given the density of hotels in Aerocity — your therapist comes straight to your room." },
   { question: "How long does a full body massage session take?", answer: "A full body massage typically takes 60 to 90 minutes, giving the therapist time to properly work through your back, shoulders, arms, legs, and feet." },
   { question: "Do you have Russian or other foreign therapists for full body massage in Aerocity?", answer: "Yes, our Russian, Thai, and Uzbek therapists are available alongside our experienced Indian staff, from ₹2,800 depending on the package." },
   { question: "Can I book a night full body massage appointment in Aerocity?", answer: "Yes, evening and night appointments can be booked in advance through our 24/7 WhatsApp and Telegram help desk, useful for late-night arrivals." },
   { question: "Is full body massage good for jet lag or travel fatigue?", answer: "Many travellers find a full body session genuinely helps — the combination of full-body coverage and relaxed pacing helps you reset after a long flight." },
-  { question: "How much does a full body massage cost in Aerocity?", answer: "A full body massage at our Aerocity outlet starts from ₹1999 for the first visit. Home and hotel spa packages start from ₹14,999 depending on duration." },
+  { question: "How much does a full body massage cost in Aerocity?", answer: "A full body massage at our Aerocity outlet starts from ₹1,499. Home and 5-star hotel spa packages are ₹12,999 for a 120-minute session." },
 ];
 
 export default function FullBodyMassageAerocityPage() {
@@ -138,7 +138,7 @@ export default function FullBodyMassageAerocityPage() {
             </div>
             <div className="absolute -bottom-5 -left-5 rounded-2xl border border-amber-200 bg-white/95 px-4 py-3 shadow-lg">
               <p className="text-sm text-gray-600">Starting from</p>
-              <p className="font-semibold text-amber-700">₹1999 first visit</p>
+              <p className="font-semibold text-amber-700">₹1,499 first visit</p>
             </div>
           </div>
         </div>
@@ -176,7 +176,7 @@ export default function FullBodyMassageAerocityPage() {
                 <p className="mt-2 leading-relaxed text-gray-600">
                   A whole body stiff from hours of flying or meetings — exactly what{" "}
                   <Link href="/full-body-massage-in-delhi" className="font-medium text-amber-700 underline hover:text-amber-800">full body massage</Link>{" "}
-                  is built for. From ₹1999.
+                  is built for. From ₹1,499.
                 </p>
               </div>
 

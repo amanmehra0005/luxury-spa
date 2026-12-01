@@ -4,9 +4,9 @@ import locations from "../components/locations";
 const loc = locations["preet-vihar"];
 
 export const metadata = {
-  title: "Russian Spa in Preet Vihar | Best Body Massage From ₹1999",
+  title: "Russian Spa in Preet Vihar | Best Body Massage From ₹1499",
   description:
-    "Best spa in Preet Vihar for full body & body massage near Vikas Marg Metro. Certified therapists, hygienic private rooms, home & hotel spa. Book from ₹1999!",
+    "Best spa in Preet Vihar for full body & body massage near Vikas Marg Metro. Certified therapists, hygienic private rooms, home & hotel spa. Book from ₹1499!",
   keywords: [
     "spa in preet vihar",
     "best spa in preet vihar",
@@ -30,7 +30,7 @@ export const metadata = {
   openGraph: {
     title: "Best Spa in Preet Vihar - Full Body Massage Near Vikas Marg | Luxury Russian Spa",
     description:
-      "Best spa in Preet Vihar for full body & body massage near Vikas Marg Metro. Certified therapists, hygienic private rooms, home & hotel spa. Book from ₹1999!",
+      "Best spa in Preet Vihar for full body & body massage near Vikas Marg Metro. Certified therapists, hygienic private rooms, home & hotel spa. Book from ₹1499!",
     images: ["https://www.luxuryrussianspa.com/images/fpkdl.com_960_1758982094_exfoliation-with-natural-bristle-brush-dry-brush-massage-preparing-skin-epilation_470400-470.jpg"],
     type: "website",
     url: "https://www.luxuryrussianspa.com/spa-in-preet-vihar",

@@ -50,7 +50,6 @@ export default function HomeTherapistsRow() {
                   src={item.image}
                   alt={`${item.label} - Luxury Russian Spa Delhi`}
                   fill
-                  unoptimized
                   sizes="(max-width: 640px) 50vw, (max-width: 1024px) 33vw, 16vw"
                   className="object-cover object-top transition-transform duration-500 group-hover:scale-105"
                 />

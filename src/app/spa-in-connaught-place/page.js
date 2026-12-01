@@ -45,9 +45,9 @@ const spaSchema = {
 };
 
 export const metadata = {
-  title: "Russian Spa in Connaught Place At Just ₹1499 | Open 24/7 Near Rajiv Chowk",
+  title: "Russian Spa in Connaught Place | At Just ₹1499 | Open 24/7",
   description:
-    "Best Russian Spa in Connaught Place inside The Park hotel & near Rajiv Chowk. Certified Russian therapists, attached hot rain shower, in-room hotel visits & ₹1499 offer. Open 24/7.",
+    "Best Russian Spa in Connaught Place near The Park & Rajiv Chowk. Certified Russian therapists, private suites & hot shower from ₹1499. Zero advance. 24/7!",
   keywords: [
     "spa in connaught place",
     "russian spa in connaught place",
@@ -65,9 +65,9 @@ export const metadata = {
     canonical: PAGE_URL,
   },
   openGraph: {
-    title: "Russian Spa in Connaught Place At Just ₹1499 | Open 24/7 Near Rajiv Chowk",
+    title: "Russian Spa in Connaught Place | At Just ₹1499 | Open 24/7",
     description:
-      "Best Russian Spa in Connaught Place inside The Park hotel & near Rajiv Chowk. Certified Russian therapists, attached hot rain shower, in-room hotel visits & ₹1499 offer. Open 24/7.",
+      "Best Russian Spa in Connaught Place near The Park & Rajiv Chowk. Certified Russian therapists, private suites & hot shower from ₹1499. Zero advance. 24/7!",
     url: PAGE_URL,
     siteName: "Luxury Russian Spa",
     images: [{ url: IMAGE_URL, width: 800, height: 600, alt: "Spa in Connaught Place at Luxury Russian Spa" }],
@@ -75,9 +75,9 @@ export const metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Russian Spa in Connaught Place At Just ₹1499 | Open 24/7 Near Rajiv Chowk",
+    title: "Russian Spa in Connaught Place | At Just ₹1499 | Open 24/7",
     description:
-      "Best Russian Spa in Connaught Place inside The Park hotel & near Rajiv Chowk. Certified Russian therapists, attached hot rain shower, in-room hotel visits & ₹1499 offer. Open 24/7.",
+      "Best Russian Spa in Connaught Place near The Park & Rajiv Chowk. Certified Russian therapists, private suites & hot shower from ₹1499. Zero advance. 24/7!",
     images: [IMAGE_URL],
   },
 };

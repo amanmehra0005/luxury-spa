@@ -32,7 +32,7 @@ const spaSchema = {
   url: PAGE_URL,
   image: IMAGE_URL,
   telephone: "+91-9990193385",
-  priceRange: "₹1499 - ₹19999",
+  priceRange: "₹1499 - ₹12999",
   address: {
     "@type": "PostalAddress",
     addressLocality: "Greater Kailash, New Delhi",
@@ -46,9 +46,9 @@ const spaSchema = {
 };
 
 export const metadata = {
-  title: "Russian Spa in Greater Kailash | Best Body Massage ₹1999",
+  title: "Russian Spa in Greater Kailash | Best Body Massage ₹1499",
   description:
-    "Luxury Russian Spa in Greater Kailash near M-Block Market & Kailash Colony Metro. Certified foreign therapists, private VIP suites & ₹1499 welcome rate. Book on WhatsApp!",
+    "Luxury Russian Spa in Greater Kailash near M-Block Market & Kailash Colony Metro. Certified therapists, private suites & ₹1499 welcome rate. Book today!",
   keywords: [
     "spa in greater kailash",
     "spa gk",

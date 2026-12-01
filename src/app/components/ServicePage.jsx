@@ -32,9 +32,8 @@ import photos from "../gallery/galleryData";
 
 const SITE = "https://www.luxuryrussianspa.com";
 const PRICES = [
-  { option: "Outlet", time: "60 min", price: "₹1,999", value: 1999, note: "Private room, hot shower after" },
-  { option: "Home or Hotel", time: "90 min", price: "₹14,999", value: 14999, note: "Therapist comes to you" },
-  { option: "5 Star Hotel Spa", time: "120 min", price: "₹19,999", value: 19999, note: "International therapist" },
+  { option: "Spa Outlet", time: "60 min", price: "₹1,499", value: 1499, note: "Private room, hot shower after" },
+  { option: "5 Star Hotel & Home Spa", time: "120 min", price: "₹12,999", value: 12999, note: "International therapist comes to your room or home" },
 ];
 
 // Delhi only: every chip links to that neighbourhood's outlet page
@@ -47,9 +46,9 @@ const DELHI_ZONES = [
 ];
 
 const ways = [
-  { icon: Leaf, title: "At an Outlet", price: "₹1,999 / 60 min", text: "Walk into one of our 24+ outlets across Delhi, from Saket and Rajouri Garden to Rohini and Laxmi Nagar." },
-  { icon: Home, title: "At Home", price: "₹14,999 / 90 min", text: "A therapist comes to your home anywhere in Delhi with towels and oils. No traffic on the way back." },
-  { icon: Hotel, title: "At Your Hotel", price: "₹14,999–₹19,999", text: "Staying in Delhi? Send your hotel and room number and we'll come up to you." },
+  { icon: Leaf, title: "At an Outlet", price: "₹1,499 / 60 min", text: "Walk into one of our 24+ outlets across Delhi, from Saket and Rajouri Garden to Rohini and Laxmi Nagar." },
+  { icon: Home, title: "At Home", price: "₹12,999 / 120 min", text: "A therapist comes to your home anywhere in Delhi with towels and oils. No traffic on the way back." },
+  { icon: Hotel, title: "At Your Hotel", price: "₹12,999 / 120 min", text: "Staying in Delhi? Send your hotel and room number and we'll come up to you." },
 ];
 
 const promises = [
@@ -132,7 +131,7 @@ export default function ServicePage({ svc }) {
     { icon: Clock, label: "Bookings 24/7" },
   ];
   const quickFacts = [
-    { value: "₹1,999", label: "Starting Price", note: "60-minute session" },
+    { value: "₹1,499", label: "Starting Price", note: "60-minute session" },
     { value: "24+", label: "Delhi Outlets", note: "South, West, North & East" },
     { value: svc.durationFact || "60–120", label: "Minutes", note: "Pick your session" },
     { value: "₹0", label: "Hidden Charges", note: "Price fixed before you book" },

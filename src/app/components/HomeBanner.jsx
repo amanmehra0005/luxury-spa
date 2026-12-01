@@ -71,7 +71,7 @@ export default function HomeBanner() {
           <p className="mt-5 max-w-2xl text-sm sm:text-base lg:text-lg leading-relaxed text-white/85">
             Long day? Our Indian and Russian therapists will take it from here. As a luxury spa in Delhi NCR
             with 24+ outlets and partner 5-star hotels, there&apos;s usually one close to you. Swedish, deep
-            tissue, Thai or aromatherapy, in a private room, from just ₹1999.
+            tissue, Thai or aromatherapy, in a private room, from just ₹1,499.
           </p>
 
           <div className="mt-9 flex w-full flex-col sm:w-auto sm:flex-row gap-4">

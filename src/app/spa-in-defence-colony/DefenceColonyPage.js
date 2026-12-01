@@ -371,6 +371,7 @@ export default function DefenceColonyPage() {
               </div>
             </div>
           </div>
+          
         </div>
       </section>
 

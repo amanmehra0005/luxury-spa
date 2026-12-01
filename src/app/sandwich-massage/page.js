@@ -41,21 +41,20 @@ const serviceSchema = {
   },
   areaServed: ["Delhi", "New Delhi", "Delhi NCR", "Noida", "Gurgaon"],
   offers: [
-    { "@type": "Offer", name: "Spa Outlet – 60 min", price: "1999", priceCurrency: "INR" },
-    { "@type": "Offer", name: "Hotel Outlet – 90 min", price: "14999", priceCurrency: "INR" },
-    { "@type": "Offer", name: "5 Star Hotel Spa – 120 min", price: "19999", priceCurrency: "INR" },
+    { "@type": "Offer", name: "Spa Outlet – 60 min", price: "1499", priceCurrency: "INR" },
+    { "@type": "Offer", name: "5 Star Hotel & Home Spa – 120 min", price: "12999", priceCurrency: "INR" },
   ],
 };
 
 export const metadata = {
-  title: "Sandwich Massage in Delhi | 4-Hand Luxury Therapy From ₹1999",
+  title: "Sandwich Massage in Delhi | 4-Hand Luxury Therapy From ₹1499",
   description:
-    "Experience authentic Sandwich Massage in Delhi by two synchronized therapists. Private VIP rooms, attached shower & clear rates from ₹1999. Book on WhatsApp!",
+    "Experience authentic Sandwich Massage in Delhi by two synchronized therapists. Private VIP rooms, attached shower & clear rates from ₹1499. Book on WhatsApp!",
   alternates: {
     canonical: PAGE_URL,
   },
   openGraph: {
-    title: "Sandwich Massage in Delhi | Two Therapists, From ₹1999",
+    title: "Sandwich Massage in Delhi | Two Therapists, From ₹1499",
     description:
       "A full body massage by two therapists at once. Outlets across Delhi NCR and 5-star hotel sessions. See prices and book on WhatsApp.",
     url: PAGE_URL,
@@ -65,7 +64,7 @@ export const metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Sandwich Massage in Delhi | Two Therapists, From ₹1999",
+    title: "Sandwich Massage in Delhi | Two Therapists, From ₹1499",
     description:
       "A full body massage by two therapists at once. Outlets across Delhi NCR and 5-star hotel sessions. See prices and book on WhatsApp.",
     images: [IMAGE_URL],

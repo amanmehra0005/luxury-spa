@@ -51,7 +51,7 @@ const faqs = [
   {
     question: "How much does a B2B massage cost in Delhi?",
     answer:
-      "At Luxury Russian Spa outlets across Delhi NCR, first-visit introductory offers start from ₹1499 for a 60-minute session. In-room 5-star hotel sessions in Aerocity or Central Delhi start at ₹14,999 for 90 minutes with certified Russian therapists.",
+      "At Luxury Russian Spa outlets across Delhi NCR, first-visit introductory offers start from ₹1,499 for a 60-minute session. In-room 5-star hotel sessions in Aerocity or Central Delhi are ₹12,999 for 120 minutes with certified Russian therapists.",
   },
   {
     question: "What is the difference between B2B massage and Nuru massage?",
@@ -347,13 +347,13 @@ export default function B2BMassageBlogPage() {
                           <td className="p-4 font-medium text-gray-900">Overnight Full Night Spa</td>
                           <td className="p-4">Overnight</td>
                           <td className="p-4">Russian / International</td>
-                          <td className="p-4 font-semibold">₹14,999</td>
+                          <td className="p-4 font-semibold">₹12,999</td>
                         </tr>
                         <tr>
                           <td className="p-4 font-medium text-gray-900">5-Star Hotel In-Room Visit</td>
-                          <td className="p-4">90 Minutes</td>
+                          <td className="p-4">120 Minutes</td>
                           <td className="p-4">Russian / European</td>
-                          <td className="p-4 font-semibold">₹14,999</td>
+                          <td className="p-4 font-semibold">₹12,999</td>
                         </tr>
                       </tbody>
                     </table>

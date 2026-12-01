@@ -38,74 +38,305 @@ import photos from "../gallery/galleryData";
 const SITE = "https://www.luxuryrussianspa.com";
 const ICONS = { train: TrainFront, car: Car, clock: Clock, plane: Plane, shop: ShoppingBag, home: Home, hotel: Hotel, users: Users, pin: MapPin };
 
-export const PRICES = { offer: "₹1,499", outlet: "₹1,999", home: "₹14,999", fiveStar: "₹19,999" };
+export const PRICES = { offer: "₹1,499", outlet: "₹1,499", home: "₹12,999", fiveStar: "₹12,999" };
 
 const linkClass = "font-semibold text-amber-700 underline decoration-amber-700/40 underline-offset-4 hover:decoration-amber-700";
 
-const defaultMoods = [
-  {
-    id: "stressed",
-    label: "Stressed and worn out",
-    emoji: "😮‍💨",
-    pick: "Full Body Massage",
-    time: "60–90 min",
-    why: "Warm oil, head to toe, and an hour where nobody needs anything from you. This is the one most guests book.",
-    points: ["Our most booked massage", "Quiet private room", "Most people sleep better that night"],
-    href: "/full-body-massage-in-delhi",
-  },
-  {
-    id: "desk",
-    label: "Stiff neck from the desk",
-    emoji: "💻",
-    pick: "Deep Tissue Massage",
-    time: "60–90 min",
-    why: "Long days at a laptop lock up your neck and shoulders. Deep tissue uses slow, firm pressure right where the knots are.",
-    points: ["Firm pressure on problem areas", "Tell us where it hurts", "You'll feel looser by morning"],
-    href: "/deep-tissue-massage-in-delhi",
-  },
-  {
-    id: "couple",
-    label: "Coming as a couple",
-    emoji: "💑",
-    pick: "Couple Massage",
-    time: "60–120 min",
-    why: "Two tables, two therapists, one private room. You can each choose a different massage if you like.",
-    points: ["Private room for two", "Same or different massages", "At our outlet or at home"],
-    href: "/couple-massage",
-  },
-  {
-    id: "calm",
-    label: "Want to feel calm",
-    emoji: "🌿",
-    pick: "Aromatherapy Massage",
-    time: "60–90 min",
-    why: "A gentler massage with essential oils chosen to settle you down. Book this one when your mind is more tired than your body.",
-    points: ["Pick your oil", "Light to medium pressure", "Very quiet and relaxing"],
-    href: "/aromatherapy-massage-in-delhi",
-  },
+function slugHash(slug = "") {
+  let h = 0;
+  for (let i = 0; i < slug.length; i++) h = (h * 31 + slug.charCodeAt(i)) >>> 0;
+  return h;
+}
+
+const MOOD_SETS = [
+  [
+    {
+      id: "stressed",
+      label: "Stressed and worn out",
+      emoji: "😮‍💨",
+      pick: "Full Body Massage",
+      time: "60–90 min",
+      why: "Warm oil, head to toe, and an hour where nobody needs anything from you. This is the one most guests book.",
+      points: ["Our most booked massage", "Quiet private room", "Most people sleep better that night"],
+      href: "/full-body-massage-in-delhi",
+    },
+    {
+      id: "desk",
+      label: "Stiff neck from the desk",
+      emoji: "💻",
+      pick: "Deep Tissue Massage",
+      time: "60–90 min",
+      why: "Long days at a laptop lock up your neck and shoulders. Deep tissue uses slow, firm pressure right where the knots are.",
+      points: ["Firm pressure on problem areas", "Tell us where it hurts", "You'll feel looser by morning"],
+      href: "/deep-tissue-massage-in-delhi",
+    },
+    {
+      id: "couple",
+      label: "Coming as a couple",
+      emoji: "💑",
+      pick: "Couple Massage",
+      time: "60–120 min",
+      why: "Two tables, two therapists, one private room. You can each choose a different massage if you like.",
+      points: ["Private room for two", "Same or different massages", "At our outlet or at home"],
+      href: "/couple-massage",
+    },
+    {
+      id: "calm",
+      label: "Want to feel calm",
+      emoji: "🌿",
+      pick: "Aromatherapy Massage",
+      time: "60–90 min",
+      why: "A gentler massage with essential oils chosen to settle you down. Book this one when your mind is more tired than your body.",
+      points: ["Pick your oil", "Light to medium pressure", "Very quiet and relaxing"],
+      href: "/aromatherapy-massage-in-delhi",
+    },
+  ],
+  [
+    {
+      id: "fatigue",
+      label: "Body feels heavy after travel",
+      emoji: "🚗",
+      pick: "Full Body Massage",
+      time: "60–90 min",
+      why: "Traffic, driving, and long commutes build fatigue in your lower back and calves. Slow warm-oil strokes reset your body fast.",
+      points: ["Top-to-bottom coverage", "Sanitized room & hot shower", "Great after commuting"],
+      href: "/full-body-massage-in-delhi",
+    },
+    {
+      id: "knots",
+      label: "Tight shoulders & back pain",
+      emoji: "💪",
+      pick: "Deep Tissue Massage",
+      time: "60–90 min",
+      why: "Target stubborn muscle knots along the spine and shoulder blades with steady thumb and forearm pressure.",
+      points: ["Focused trigger-point work", "Adjusted to your comfort", "Ideal for desk strain"],
+      href: "/deep-tissue-massage-in-delhi",
+    },
+    {
+      id: "two",
+      label: "Booking for two people",
+      emoji: "🕯️",
+      pick: "Couple Massage",
+      time: "60–120 min",
+      why: "Enjoy side-by-side relaxation with two dedicated therapists in one spacious suite without stepping out of your zone.",
+      points: ["Side-by-side beds", "Custom pressure each", "Outlet or home suite"],
+      href: "/couple-massage",
+    },
+    {
+      id: "sleep",
+      label: "Trouble sleeping at night",
+      emoji: "🌙",
+      pick: "Aromatherapy Massage",
+      time: "60–90 min",
+      why: "Soothing lavender or chamomile oil paired with rhythmic sweeping strokes helps quiet racing thoughts before bed.",
+      points: ["Essential oil blends", "Smooth gentle pacing", "Calms nervous tension"],
+      href: "/aromatherapy-massage-in-delhi",
+    },
+  ],
+  [
+    {
+      id: "reset",
+      label: "Need a complete weekend reset",
+      emoji: "✨",
+      pick: "Full Body Massage",
+      time: "60–90 min",
+      why: "Set aside your phone for an hour in a dimly lit suite while warm oil melts tension from neck to feet.",
+      points: ["Peaceful closed room", "Zero rush 60–90 min", "Fresh linen & hot shower"],
+      href: "/full-body-massage-in-delhi",
+    },
+    {
+      id: "posture",
+      label: "Sore muscles from workouts",
+      emoji: "🏋️",
+      pick: "Deep Tissue Massage",
+      time: "60–90 min",
+      why: "Heavy lifting or long runs tighten leg and back fascia. Slow deep strokes boost circulation and speed up recovery.",
+      points: ["Supports muscle recovery", "Deep myofascial release", "Flexible pressure levels"],
+      href: "/deep-tissue-massage-in-delhi",
+    },
+    {
+      id: "partner",
+      label: "Weekend plan with a partner",
+      emoji: "💐",
+      pick: "Couple Massage",
+      time: "60–120 min",
+      why: "Unwind together in a calm candlelit space with complimentary refreshments and two therapists working in harmony.",
+      points: ["Shared private suite", "Choice of oil therapy", "Zero hidden extras"],
+      href: "/couple-massage",
+    },
+    {
+      id: "mind",
+      label: "Mentally drained & anxious",
+      emoji: "🍃",
+      pick: "Aromatherapy Massage",
+      time: "60–90 min",
+      why: "Delicate botanical scents and light rhythmic touch shift your body out of constant work mode.",
+      points: ["Soothing botanical oils", "Feather-light to medium", "Deep mental relief"],
+      href: "/aromatherapy-massage-in-delhi",
+    },
+  ],
+  [
+    {
+      id: "burnout",
+      label: "Exhausted from back-to-back calls",
+      emoji: "📱",
+      pick: "Full Body Massage",
+      time: "60–90 min",
+      why: "Uninterrupted quiet time with warm herbal or neutral oils so your body finally catches a break from screens.",
+      points: ["Complete full-body care", "Discreet private space", "Pay only after session"],
+      href: "/full-body-massage-in-delhi",
+    },
+    {
+      id: "stiffness",
+      label: "Locked neck & lower back",
+      emoji: "🦴",
+      pick: "Deep Tissue Massage",
+      time: "60–90 min",
+      why: "Deliberate, slow-paced strokes break up tight bands in the trapezius and lumbar muscles without rushing.",
+      points: ["Targets chronic stiffness", "Therapist checks pain scale", "Lasting relief next day"],
+      href: "/deep-tissue-massage-in-delhi",
+    },
+    {
+      id: "celebrate",
+      label: "Special evening for two",
+      emoji: "🥂",
+      pick: "Couple Massage",
+      time: "60–120 min",
+      why: "Celebrate an anniversary or quiet evening together with synchronized therapy in an ensuite private room.",
+      points: ["Ensuite hot shower", "Two certified therapists", "Book outlet or hotel"],
+      href: "/couple-massage",
+    },
+    {
+      id: "fresh",
+      label: "Just want soft soothing comfort",
+      emoji: "🌸",
+      pick: "Aromatherapy Massage",
+      time: "60–90 min",
+      why: "Zero painful pressure—just warm, fragrant oil and fluid strokes designed purely to help you breathe deeper.",
+      points: ["Gentle sensory touch", "Custom scent selection", "Softens dry skin"],
+      href: "/aromatherapy-massage-in-delhi",
+    },
+  ],
 ];
 
-const services = [
-  { title: "Full Body Massage", text: "Warm oil, head to toe. If you're not sure what to pick, start here.", time: "60–90 min", href: "/full-body-massage-in-delhi" },
-  { title: "Deep Tissue Massage", text: "Slow, firm pressure for a stiff neck, tight shoulders and a sore back.", time: "60–90 min", href: "/deep-tissue-massage-in-delhi" },
-  { title: "Thai Massage", text: "Stretching on a mat in loose clothes, no oil. Great after a day on your feet.", time: "60 min", href: "/thai-massage-in-delhi" },
-  { title: "Couple Massage", text: "Two therapists, one private room. At our outlet or at home.", time: "60–120 min", href: "/couple-massage" },
-  { title: "Sandwich Massage", text: "Two therapists working on you at once. It sounds unusual until you've tried it.", time: "60–90 min", href: "/sandwich-massage" },
-  { title: "Aromatherapy Massage", text: "Gentle pressure and essential oils, for when your mind needs the break.", time: "60–90 min", href: "/aromatherapy-massage-in-delhi" },
+const SERVICE_SETS = [
+  [
+    { title: "Full Body Massage", text: "Warm oil, head to toe. If you're not sure what to pick, start here.", time: "60–90 min", href: "/full-body-massage-in-delhi" },
+    { title: "Deep Tissue Massage", text: "Slow, firm pressure for a stiff neck, tight shoulders and a sore back.", time: "60–90 min", href: "/deep-tissue-massage-in-delhi" },
+    { title: "Thai Massage", text: "Stretching on a mat in loose clothes, no oil. Great after a day on your feet.", time: "60 min", href: "/thai-massage-in-delhi" },
+    { title: "Couple Massage", text: "Two therapists, one private room. At our outlet or at home.", time: "60–120 min", href: "/couple-massage" },
+    { title: "Sandwich Massage", text: "Two therapists working on you at once. Four-hand synchronized relief.", time: "60–90 min", href: "/sandwich-massage" },
+    { title: "Aromatherapy Massage", text: "Gentle pressure and essential oils, for when your mind needs the break.", time: "60–90 min", href: "/aromatherapy-massage-in-delhi" },
+  ],
+  [
+    { title: "Full Body Massage", text: "Long gliding strokes from shoulders to soles to wash away daily stress.", time: "60–90 min", href: "/full-body-massage-in-delhi" },
+    { title: "Deep Tissue Massage", text: "Targets stubborn deep muscle knots caused by laptop posture or gym strain.", time: "60–90 min", href: "/deep-tissue-massage-in-delhi" },
+    { title: "Thai Massage", text: "Traditional dry acupressure and assisted stretching for flexible joints.", time: "60 min", href: "/thai-massage-in-delhi" },
+    { title: "Couple Massage", text: "Relax side-by-side in one suite—choose Swedish, deep tissue, or aroma.", time: "60–120 min", href: "/couple-massage" },
+    { title: "Sandwich Massage", text: "Dual-therapist four-hand technique covering left and right simultaneously.", time: "60–90 min", href: "/sandwich-massage" },
+    { title: "Aromatherapy Massage", text: "Soothing lavender or eucalyptus oils paired with light, calming strokes.", time: "60–90 min", href: "/aromatherapy-massage-in-delhi" },
+  ],
+  [
+    { title: "Full Body Massage", text: "Complete relaxation using warm herbal oils inside a quiet, locked suite.", time: "60–90 min", href: "/full-body-massage-in-delhi" },
+    { title: "Deep Tissue Massage", text: "Firm therapeutic bodywork built to relieve lower back and neck tension.", time: "60–90 min", href: "/deep-tissue-massage-in-delhi" },
+    { title: "Thai Massage", text: "Performed in comfortable cotton attire on a floor mat—no sticky oil.", time: "60 min", href: "/thai-massage-in-delhi" },
+    { title: "Couple Massage", text: "Ideal weekend or anniversary retreat at our outlet or in your room.", time: "60–120 min", href: "/couple-massage" },
+    { title: "Sandwich Massage", text: "Double the hands for effortless deep relaxation in a single session.", time: "60–90 min", href: "/sandwich-massage" },
+    { title: "Aromatherapy Massage", text: "Botanical oils chosen for sleep support, mood lift, and skin hydration.", time: "60–90 min", href: "/aromatherapy-massage-in-delhi" },
+  ],
+  [
+    { title: "Full Body Massage", text: "Balanced head-to-toe therapy suited for both first-timers and regular guests.", time: "60–90 min", href: "/full-body-massage-in-delhi" },
+    { title: "Deep Tissue Massage", text: "Slow myofascial pressure tailored to release tight traps and sore calves.", time: "60–90 min", href: "/deep-tissue-massage-in-delhi" },
+    { title: "Thai Massage", text: "Rhythmic palm pressure and yoga-style stretches to boost mobility fast.", time: "60 min", href: "/thai-massage-in-delhi" },
+    { title: "Couple Massage", text: "Two therapists attend both partners together in one tranquil private suite.", time: "60–120 min", href: "/couple-massage" },
+    { title: "Sandwich Massage", text: "Two specialists work in mirror rhythm across both sides of your body.", time: "60–90 min", href: "/sandwich-massage" },
+    { title: "Aromatherapy Massage", text: "Light sensory strokes using aromatic extracts to calm overworked minds.", time: "60–90 min", href: "/aromatherapy-massage-in-delhi" },
+  ],
 ];
 
-const therapists = [
-  { name: "Russian", note: "Long, flowing strokes that help you switch off" },
-  { name: "Uzbek", note: "Firm and steady, good for tired muscles" },
-  { name: "Thai", note: "Stretching and pressure points, no oil" },
-  { name: "Indian", note: "Warm oil and deep, familiar techniques" },
+const THERAPIST_SETS = [
+  [
+    { name: "Russian", note: "Long, flowing strokes that help you switch off" },
+    { name: "Foreigner", note: "Steady international techniques for tired muscles" },
+    { name: "Thai", note: "Stretching and pressure points, no oil" },
+    { name: "Indian", note: "Warm oil and deep, familiar techniques" },
+  ],
+  [
+    { name: "Russian", note: "Smooth rhythmic touch ideal for total mental unwinding" },
+    { name: "Uzbek", note: "Balanced medium-to-firm work for back and shoulders" },
+    { name: "Thai", note: "Oil-free acupressure and assisted mat stretching" },
+    { name: "Indian", note: "Authentic herbal oil relief honed over years of practice" },
+  ],
+  [
+    { name: "Russian", note: "Gentle luxury bodywork for stress recovery and better sleep" },
+    { name: "Foreigner", note: "Experienced European-style full body relaxation" },
+    { name: "Thai", note: "Joint mobility and energy-line therapy on padded mats" },
+    { name: "Indian", note: "Deep pressure targeting knots in neck and lumbar muscles" },
+  ],
+  [
+    { name: "Russian", note: "Unhurried, soothing strokes tailored for calm private suites" },
+    { name: "Uzbek", note: "Consistent firm pressure for gym soreness and office strain" },
+    { name: "Thai", note: "Energizing stretch work with zero post-session oiliness" },
+    { name: "Indian", note: "Warm sesame & almond oil techniques customized to you" },
+  ],
 ];
 
-const promises = [
-  { icon: ShieldCheck, title: "Clean and private", text: "Fresh linen for every guest and a room cleaned after each session." },
-  { icon: Users, title: "Your choice of therapist", text: "Russian or Indian, male or female, soft or firm. You decide." },
-  { icon: CreditCard, title: "Price fixed in advance", text: "We confirm it on WhatsApp. That's exactly what you pay." },
-  { icon: CalendarCheck, title: "Pay after", text: "UPI, cash or card, once your massage is done." },
+const PROMISE_SETS = [
+  [
+    { icon: ShieldCheck, title: "Clean and private", text: "Fresh linen for every guest and a room cleaned after each session." },
+    { icon: Users, title: "Your choice of therapist", text: "Russian or Indian, male or female, soft or firm. You decide." },
+    { icon: CreditCard, title: "Price fixed in advance", text: "We confirm it on WhatsApp. That's exactly what you pay." },
+    { icon: CalendarCheck, title: "Pay after", text: "UPI, cash or card, once your massage is done." },
+  ],
+  [
+    { icon: ShieldCheck, title: "Sanitized suites", text: "Fresh towels, disposable essentials, and attached hot showers in every room." },
+    { icon: Users, title: "Verified therapists", text: "Preview profiles beforehand and pick soft, medium, or firm pressure." },
+    { icon: CreditCard, title: "No hidden fees", text: "Transparent rate locked on WhatsApp before you step out." },
+    { icon: CalendarCheck, title: "Zero advance at outlet", text: "Inspect your room first and pay via UPI, cash, or card afterwards." },
+  ],
+  [
+    { icon: ShieldCheck, title: "100% discrete setup", text: "Soundproof closed rooms with zero interruptions or walk-in crowding." },
+    { icon: Users, title: "International team", text: "Certified Russian, Thai, and Indian professionals trained in safety." },
+    { icon: CreditCard, title: "Clear rates", text: "₹1,499 welcome offer or fixed package rates—never inflated at reception." },
+    { icon: CalendarCheck, title: "Flexible payments", text: "Pay conveniently by GPay, PhonePe, Paytm, card, or cash after completion." },
+  ],
+  [
+    { icon: ShieldCheck, title: "Hotel-grade hygiene", text: "Spotless treatment tables, fresh sheets, and warm shower facilities." },
+    { icon: Users, title: "Matched to your mood", text: "Tell us if your back hurts or you simply need calm—we pair you right." },
+    { icon: CreditCard, title: "Honest billing", text: "What our concierge confirms on WhatsApp is the exact final bill." },
+    { icon: CalendarCheck, title: "Pay post-session", text: "Zero upfront deposit required for outlet visits; settle up after relaxing." },
+  ],
+];
+
+const VISIT_STEP_SETS = [
+  [
+    { time: "Before you come", title: "Send us a message", text: "A WhatsApp text is plenty. Mention the massage, time, and any therapist preference." },
+    { time: "When you arrive", title: "Straight to your room", text: "We share the exact address once confirmed. You walk straight into a private room without waiting." },
+    { time: "First few minutes", title: "A quick chat", text: "Your therapist asks which muscles feel stiff and whether you prefer light or firm pressure." },
+    { time: "60 to 90 minutes", title: "The massage", text: "Warm oils, low lighting, and calm pacing so you can genuinely switch off." },
+    { time: "Afterwards", title: "Take your time", text: "Use the attached hot shower, grab some water, and head out feeling lighter." },
+  ],
+  [
+    { time: "Step 01", title: "Quick WhatsApp check", text: "Ask for open slots, preview available therapist options, and lock in your exact rate." },
+    { time: "Step 02", title: "Discreet check-in", text: "No crowded waiting lobby. Our host guides you straight into a fresh, climate-controlled suite." },
+    { time: "Step 03", title: "Customize pressure", text: "Share trouble spots—like upper back, calves, or lower lumbar—so the session fits you." },
+    { time: "Step 04", title: "Unhurried therapy", text: "Full 60 or 90 minutes on the clock with soothing music and clean towels." },
+    { time: "Step 05", title: "Shower & settle up", text: "Rinse off in a warm rain shower and pay comfortably via UPI, cash, or card afterwards." },
+  ],
+  [
+    { time: "Booking", title: "Pick time & style", text: "Message +91 99901 93385 with your area and preferred therapy (outlet, home, or hotel)." },
+    { time: "Arrival", title: "Meet your therapist", text: "Arrive at our nearby outlet and meet your therapist before starting—zero advance payment." },
+    { time: "Setup", title: "Oil & scent check", text: "Pick neutral warm oil or essential oils like lavender and tell us your ideal firmness." },
+    { time: "Session", title: "Complete stress relief", text: "Smooth, steady strokes relieve tired muscles while keeping the room peaceful and quiet." },
+    { time: "Wrap-up", title: "Fresh & relaxed", text: "Take a warm shower, rest a minute with water, and return refreshed." },
+  ],
+  [
+    { time: "1 · Message", title: "Confirm your slot", text: "Share your preferred time on WhatsApp. We confirm therapist availability within minutes." },
+    { time: "2 · Check-in", title: "Private suite entry", text: "Walk directly into a sanitized private room ready with clean linen and warm ambiance." },
+    { time: "3 · Preferences", title: "Brief consultation", text: "Point out stiff joints or sensitive areas so your therapist tailors every stroke." },
+    { time: "4 · Therapy", title: "Full-length massage", text: "No rushed timers—enjoy calm, rhythmic bodywork from neck and shoulders down to your feet." },
+    { time: "5 · Finish", title: "Hot shower & pay", text: "Clean up in an attached shower and settle the pre-confirmed rate after your session." },
+  ],
 ];
 
 function heroPhoto(loc) {
@@ -115,41 +346,71 @@ function heroPhoto(loc) {
 
 export function locationFaqs(loc) {
   const home = loc.homeAreas ? ` anywhere in ${loc.homeAreas}` : "";
-  return [
+  const v = slugHash(loc.slug) % 4;
+  const bookingQuestions = [
     {
-      question: `Where is your spa in ${loc.name}?`,
-      answer: `Our spa in ${loc.name} is ${loc.nearLine}. We send the exact location on WhatsApp as soon as your slot is confirmed. If you'd rather stay in, we can come to your home${home} instead.`,
+      question: `How do I reserve a slot at your ${loc.short || loc.name} spa?`,
+      answer: `Message us on WhatsApp or call +91 99901 93385 with your preferred therapy, timing, and whether you want an outlet visit ${loc.nearShort} or a therapist at home${home}. We confirm availability and final price right on the chat.`,
     },
+    {
+      question: `Do I need to pay an advance deposit for ${loc.name} bookings?`,
+      answer: `No. Outlet bookings in ${loc.short || loc.name} follow a strict zero-advance policy. You inspect your private room, meet your therapist, and pay after your massage via UPI, cash, or card.`,
+    },
+    {
+      question: `Can I preview therapist profiles before visiting in ${loc.name}?`,
+      answer: `Yes. Message us on WhatsApp or join our Telegram channel (@luxuryrussianspa7) to check who is on shift in ${loc.name} today and lock in your slot before stepping out.`,
+    },
+    {
+      question: `How fast can I book a same-day session in ${loc.short || loc.name}?`,
+      answer: `Most slots in ${loc.name} can be confirmed within 15 to 20 minutes via WhatsApp (+91 99901 93385). Late evening and weekend sessions fill fast, so messaging an hour early helps.`,
+    },
+  ];
+  const priceQuestions = [
+    {
+      question: `What are your massage charges in ${loc.name}?`,
+      answer: `Our 60-minute outlet sessions in ${loc.name} are ${PRICES.outlet}, and our 120-minute 5-star hotel or in-room home spa packages are ${PRICES.fiveStar}. Zero hidden fees.`,
+    },
+    {
+      question: `How much does a Russian or full body massage cost in ${loc.name}?`,
+      answer: `A 60-minute Russian or full body massage at our ${loc.name} outlet is ${PRICES.outlet}, while 120-minute 5-star hotel or private home sessions are ${PRICES.fiveStar}. All rates are confirmed upfront on WhatsApp.`,
+    },
+    {
+      question: `Is the ${loc.short || loc.name} spa rate fixed or are there extra charges?`,
+      answer: `Every price is 100% fixed before you arrive: ${PRICES.outlet} for a 60-minute outlet session, and ${PRICES.fiveStar} for 5-star hotel or home service. Nothing extra is added at the counter.`,
+    },
+    {
+      question: `What is included in the ₹1,499 outlet and ₹12,999 hotel packages in ${loc.name}?`,
+      answer: `The ₹1,499 outlet package includes a 60-minute full body session in a private sanitized room with fresh linen, warm oil, and an attached hot shower. The ₹12,999 5-star hotel and home package covers a 120-minute luxury session with an international therapist.`,
+    },
+  ];
+  const therapistQuestions = [
+    {
+      question: `Do you have Russian and foreign therapists in ${loc.name}?`,
+      answer: `Yes. Alongside experienced Indian therapists, we offer Russian, foreign, and Thai specialists in ${loc.short || loc.name}. Mention your preferred therapist style on WhatsApp and we will confirm current availability.`,
+    },
+    {
+      question: `Can I request a female therapist or choose pressure in ${loc.name}?`,
+      answer: `Yes. Guests can pick soft, medium, or firm pressure and request a Russian, Thai, or Indian female therapist when messaging us for a ${loc.name} appointment.`,
+    },
+    {
+      question: `Are couple massages and home visits available in ${loc.name}?`,
+      answer: `Yes. Two therapists can attend both partners together in a private suite at our ${loc.short || loc.name} outlet, or visit your residence${home} with fresh towels and aromatic oils.`,
+    },
+    {
+      question: `Where is your spa in ${loc.name} located and how do home visits work?`,
+      answer: `Our ${loc.name} outlet is ${loc.nearLine}. We send the exact pin on WhatsApp once your slot is locked. Prefer staying in? A therapist reaches your home${home} with full supplies.`,
+    },
+  ];
+
+  return [
     ...(loc.localFaqs || []),
     {
-      question: `How much does a body massage in ${loc.name} cost?`,
-      answer: `A 60-minute body massage at our outlet is ${PRICES.outlet}. A 90-minute session at your home or hotel is ${PRICES.home}, and our 120-minute 5-star package is ${PRICES.fiveStar}. We confirm the price on WhatsApp before you book, and nothing gets added later.`,
+      question: `Where is Luxury Russian Spa in ${loc.name} located?`,
+      answer: `We operate ${loc.nearLine}. Once you confirm your time on WhatsApp (+91 99901 93385), we send the exact location pin—or dispatch a therapist directly to your residence${home}.`,
     },
-    {
-      question: `Do you have a Russian spa in ${loc.name}?`,
-      answer:
-        "Yes. Our team includes therapists from Russia, Uzbekistan and Thailand along with experienced Indian therapists. Ask for a Russian therapist when you book and we'll confirm who's free.",
-    },
-    {
-      question: `Can I get a massage at home in ${loc.short || loc.name}?`,
-      answer:
-        "Yes. The therapist comes to your home with fresh towels and oils. All you need is a quiet room with a little space around the bed.",
-    },
-    {
-      question: "Can we book a couple massage?",
-      answer:
-        "Yes. Two therapists work at the same time in one private room, at our outlet or at your home. It's a popular way to spend an anniversary or a quiet weekend.",
-    },
-    {
-      question: "Can I choose a female therapist?",
-      answer:
-        "Yes. Male guests can ask for a female therapist, and female guests can choose a male or female therapist. Just mention it when you book.",
-    },
-    {
-      question: "How do I book?",
-      answer:
-        "WhatsApp or call +91 99901 93385 with the massage you'd like, a time, and whether you're coming to us or want us at home. We confirm the slot, therapist and price on the same chat.",
-    },
+    priceQuestions[v],
+    therapistQuestions[v],
+    bookingQuestions[v],
   ];
 }
 
@@ -167,23 +428,24 @@ export function locationSchemas(loc) {
     },
     {
       "@context": "https://schema.org",
-      "@type": "DaySpa",
-      "@id": `${url}#spa`,
-      name: `Luxury Russian Spa - ${loc.name}`,
+      "@type": "Service",
+      "@id": `${url}#service`,
+      serviceType: "Spa and Massage Therapy",
+      name: `Russian Spa & Body Massage in ${loc.name}`,
       url,
       image,
-      telephone: "+91-9990193385",
-      priceRange: "₹1999 - ₹19999",
-      address: {
-        "@type": "PostalAddress",
-        addressLocality: loc.locality || `${loc.name}, New Delhi`,
-        addressRegion: loc.region || "DL",
-        ...(loc.postalCode ? { postalCode: loc.postalCode } : {}),
-        addressCountry: "IN",
+      description: loc.heroText,
+      provider: {
+        "@type": "Organization",
+        name: "Luxury Russian Spa",
+        url: `${SITE}/`,
+        telephone: "+91-9990193385",
       },
       areaServed: [loc.name, ...loc.areas.slice(0, 8)],
-      paymentAccepted: "Cash, UPI, Credit Card",
-      parentOrganization: { "@type": "Organization", name: "Luxury Russian Spa", url: `${SITE}/` },
+      offers: [
+        { "@type": "Offer", name: `Spa Outlet Body Massage (60 min) in ${loc.name}`, price: "1499", priceCurrency: "INR" },
+        { "@type": "Offer", name: `5 Star Hotel & Home Spa (120 min) in ${loc.name}`, price: "12999", priceCurrency: "INR" },
+      ],
     },
     {
       "@context": "https://schema.org",
@@ -222,10 +484,15 @@ function WhatsAppButton({ locName = "", children = "Book on WhatsApp", className
 
 export default function LocationPage({ loc }) {
   const id = loc.slug;
+  const v = slugHash(id) % 4;
   const hero = heroPhoto(loc);
   const heroSrcSet = `${hero.sm} 700w, ${hero.lg} 1600w`;
   const faqs = locationFaqs(loc);
-  const moods = [loc.localMood, ...defaultMoods].filter(Boolean);
+  const moods = [loc.localMood, ...MOOD_SETS[v]].filter(Boolean);
+  const services = SERVICE_SETS[v];
+  const therapists = THERAPIST_SETS[v];
+  const promises = PROMISE_SETS[v];
+  const visitSteps = VISIT_STEP_SETS[v];
 
   // Starts the hero image download from <head>, before the CSS is parsed
   preload(hero.sm, { as: "image", imageSrcSet: heroSrcSet, imageSizes: "100vw", fetchPriority: "high" });
@@ -246,46 +513,43 @@ export default function LocationPage({ loc }) {
 
   const pricingPlans = [
     {
-      title: "First Visit Offer",
-      price: PRICES.offer,
-      period: "45–60 min",
-      description: `Special welcome rate for new guests in ${loc.short || loc.name}`,
-      features: ["Full Body Russian Oil Massage", "Private Sanitized Room", "Choice of Therapist", "Attached Hot Shower After"],
+      title: "Spa Outlet",
+      price: PRICES.outlet,
+      period: "60 min",
+      description: `At our ${loc.short || loc.name} outlet ${loc.nearShort}`,
+      features: ["Full Body Oil, Cream or Dry Massage", "Private Sanitized Room", "Choice of Therapist", "Attached Hot Shower After"],
       icon: Sparkles,
       popular: true,
     },
     {
-      title: "Spa Outlet",
-      price: PRICES.outlet,
-      period: "60 min",
-      description: `At our outlet ${loc.nearShort}`,
-      features: ["Oil, Cream or Dry Massage", "Private Room", "Quick Consultation", "Hot Shower After"],
-      icon: Leaf,
-    },
-    {
-      title: "Home & Hotel Spa",
-      price: PRICES.home,
-      period: "90 min",
-      description: `At your home or hotel in ${loc.short || loc.name}`,
-      features: ["Oil, Cream or Dry Massage", "Therapist brings towels & oils", "Complimentary Refreshments", "90 min Session"],
-      icon: Home,
-    },
-    {
-      title: "5 Star Hotel Spa",
+      title: "5 Star Hotel & Home Spa",
       price: PRICES.fiveStar,
       period: "120 min",
-      description: "Two full hours with an international therapist",
-      features: ["International Therapists", "5-Star Property", "Aromatherapy Oils", "120 min Session"],
+      description: `Luxury in-room hotel or home visit in ${loc.short || loc.name}`,
+      features: ["International & Russian Therapists", "5-Star Hotel Suite or Home", "Aromatherapy Oils & Fresh Linen", "120 min Session"],
       icon: Star,
     },
   ];
 
-  const visitSteps = [
-    { time: "Before you come", title: "Send us a message", text: "A WhatsApp text is plenty. Something like \"full body, 6 pm, outlet\" works fine. If you'd like a particular therapist, mention it in the same message." },
-    { time: "When you arrive", title: "Straight to your room", text: "We send the exact location once your slot is confirmed. Someone meets you at the door and takes you to your own private room, so there's no waiting around." },
-    { time: "First few minutes", title: "A quick chat", text: "Your therapist asks where you're sore and how firm you like it. \"Medium, and my shoulders are stiff\" is a perfectly good answer." },
-    { time: "60 to 90 minutes", title: "The massage", text: "Low lights, warm oil, and nobody talking unless you want to. Plenty of guests drift off halfway through, and that's fine with us." },
-    { time: "Afterwards", title: "Take your time", text: `There's a hot shower if you want one. Have some water, sit for a minute, and head back into ${loc.short || loc.name} feeling a lot lighter.` },
+  const therapistFallbacks = [
+    `Many guests initially message asking for a Russian therapist in ${loc.name}, then discover we also have experienced Thai and Indian specialists on shift. Share whether you prefer slow oil work or deeper tissue pressure and we will match you cleanly.`,
+    `At our ${loc.short || loc.name} spa, certified Russian, foreign, Thai, and Indian therapists handle everything from light relaxation to focused shoulder release—just tell us your preference before arrival.`,
+    `Whether you want an international Russian therapist in ${loc.name} or a traditional Thai dry stretch session, we confirm who is free for your exact slot on WhatsApp before you leave home.`,
+    `Our ${loc.short || loc.name} team blends classic Russian relaxation, steady deep tissue work, and oil-free Thai stretching so every visit fits how tired your body feels that day.`,
+  ];
+
+  const pickerSubtexts = [
+    "Tap whatever matches how you feel today. We've put our honest suggestion next to each one.",
+    "Pick your current mood below to see the session length and therapy style that works best.",
+    "Not sure which massage fits? Choose one of the four options below for a quick recommendation.",
+    "Select how your body feels right now and see what our therapists recommend most in this area.",
+  ];
+
+  const servicesSubtexts = [
+    "Every massage happens in a private room at our outlet, or at your home. Tap one to read more.",
+    "Quiet, sanitized private suites with attached hot showers—or comfortable doorstep visits at home.",
+    "Compare our six core therapies below, each priced transparently with zero surprise counter fees.",
+    "Choose from oil-based relaxation, oil-free Thai stretching, or two-therapist couple and sandwich sessions.",
   ];
 
   return (
@@ -397,8 +661,7 @@ export default function LocationPage({ loc }) {
               </p>
               <a href={PHONE_LINK} className="mt-2 block font-title text-3xl font-bold text-primary hover:underline">{PHONE_LABEL}</a>
               <p className="mt-2 text-sm text-bodycolor">
-                It&apos;s the same number for calls and WhatsApp. Most people just message &quot;free at 6 today?&quot; and we
-                take it from there. The exact address comes on WhatsApp after you book.
+                Calls and WhatsApp both connect to our 24/7 desk. Message your preferred timing and receive the exact {loc.short || loc.name} pin right after slot confirmation.
               </p>
               <div className="mt-4 flex flex-wrap gap-3">
                 <a href={WHATSAPP_URL} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 rounded-full bg-[#15803d] px-5 py-2.5 text-sm font-semibold text-white transition-colors hover:bg-[#166534]">
@@ -413,10 +676,39 @@ export default function LocationPage({ loc }) {
         </div>
       </section>
 
+      {/* 2B. Local Neighbourhood Guide (Unique per outlet) */}
+      {loc.localGuide && (
+        <section aria-labelledby={`${id}-guide-title`} className="bg-amber-50/40 py-14 md:py-16 px-4 md:px-8 border-y border-amber-100">
+          <div className="max-w-5xl mx-auto">
+            <span className="text-xs font-bold uppercase tracking-[0.22em] text-primary">
+              Local Guide · {loc.badge}
+            </span>
+            <h2 id={`${id}-guide-title`} className="mt-2 font-title text-2xl sm:text-3xl font-bold text-amber-900">
+              {loc.localGuide.heading}
+            </h2>
+            <div className="mt-4 grid gap-6 md:grid-cols-2">
+              {loc.localGuide.paras.map((para, idx) => (
+                <p key={idx} className="text-sm sm:text-base leading-relaxed text-bodycolor">
+                  {para}
+                </p>
+              ))}
+            </div>
+            {loc.specialtyLink && (
+              <div className="mt-6 inline-flex flex-wrap items-center gap-2 rounded-2xl bg-white px-5 py-3 text-sm ring-1 ring-amber-200 shadow-sm">
+                <span className="font-semibold text-amber-900">{loc.specialtyLink.label}:</span>
+                <a href={loc.specialtyLink.href} className={linkClass}>
+                  {loc.specialtyLink.text} &rarr;
+                </a>
+              </div>
+            )}
+          </div>
+        </section>
+      )}
+
       {/* 3. Massage picker */}
       <section aria-labelledby={`${id}-picker-title`} className="bg-[#fffaf5] py-16 md:py-20 px-4 md:px-8">
         <div className="max-w-6xl mx-auto">
-          <HomeHeading id={`${id}-picker-title`} eyebrow="Not Sure What to Book?" title="Which Massage Should" highlight="You Book?" text="Tap whatever matches how you feel today. We've put our honest suggestion next to each one." />
+          <HomeHeading id={`${id}-picker-title`} eyebrow="Not Sure What to Book?" title="Which Massage Should" highlight="You Book?" text={pickerSubtexts[v]} />
           <MassagePicker moods={moods} defaultId={moods[0].id} />
         </div>
       </section>
@@ -429,7 +721,7 @@ export default function LocationPage({ loc }) {
             eyebrow={`Body Spa in ${loc.name}`}
             title={`Body Massage in ${loc.short || loc.name}:`}
             highlight="Our Menu"
-            text="Every massage happens in a private room at our outlet, or at your home. Tap one to read more."
+            text={servicesSubtexts[v]}
           />
           <ul className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
             {services.map(({ title, text, time, href }, i) => (
@@ -462,10 +754,7 @@ export default function LocationPage({ loc }) {
           <div>
             <HomeHeading light id={`${id}-russian-title`} align="left" eyebrow={`Russian Spa in ${loc.short || loc.name}`} title="Russian, Thai or Indian?" highlight="You Choose" className="!mb-6" />
             <p className="leading-relaxed text-white/80">
-              Quite a few people message us looking for a Russian spa in {loc.name} and then find out we&apos;ve got more
-              than Russian therapists. Some of the team are from Uzbekistan or Thailand, and our Indian therapists have
-              years of practice. You don&apos;t have to know which is which. Tell us whether you like firm or soft
-              pressure, and whether you want oil, and we&apos;ll pick someone for you.
+              {loc.therapistCopy || therapistFallbacks[v]}
             </p>
             <WhatsAppButton className="mt-8 !bg-secondary !text-dark hover:!bg-white">Pick My Therapist</WhatsAppButton>
           </div>
@@ -499,7 +788,7 @@ export default function LocationPage({ loc }) {
               </>
             }
           />
-          <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-4 md:items-stretch">
+          <div className="max-w-4xl mx-auto grid gap-8 md:grid-cols-2 md:items-stretch">
             {pricingPlans.map(({ title, price, period, description, features, icon: Icon, popular }) => (
               <div key={title} className={`relative flex flex-col rounded-3xl p-8 transition-transform duration-300 hover:-translate-y-1 ${popular ? "bg-dark text-white shadow-[0_25px_60px_rgba(43,24,16,0.35)] md:-my-4 md:py-12" : "bg-amber-50 ring-1 ring-amber-100"}`}>
                 {popular && (

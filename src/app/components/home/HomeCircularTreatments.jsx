@@ -73,7 +73,6 @@ export default function HomeCircularTreatments() {
                   src={item.image}
                   alt={item.title}
                   fill
-                  unoptimized
                   sizes="(max-width: 640px) 100vw, 260px"
                   className="object-cover object-center transition-transform duration-700 group-hover:scale-108"
                 />

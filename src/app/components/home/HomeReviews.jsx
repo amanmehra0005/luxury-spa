@@ -105,7 +105,7 @@ export default function HomeReviews() {
                         src={rev.avatar}
                         alt={rev.name}
                         fill
-                        unoptimized
+                        sizes="48px"
                         className="object-cover"
                       />
                     </div>

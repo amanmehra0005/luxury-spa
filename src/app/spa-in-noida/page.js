@@ -32,7 +32,7 @@ const spaSchema = {
   url: PAGE_URL,
   image: IMAGE_URL,
   telephone: "+91-9990193385",
-  priceRange: "₹1999 - ₹19999",
+  priceRange: "₹1499 - ₹12999",
   address: {
     "@type": "PostalAddress",
     addressLocality: "Sector 18, Noida",
@@ -46,9 +46,9 @@ const spaSchema = {
 };
 
 export const metadata = {
-  title: "Russian Spa in Noida (Sector 18) | Best Body Massage ₹1999",
+  title: "Russian Spa in Noida (Sector 18) | Best Body Massage ₹1499",
   description:
-    "Spa near Noida Sector 18, or a therapist at your home in Noida, Extension or Greater Noida. Russian & Thai therapists, ₹1,999. Ask today's slots on WhatsApp.",
+    "Spa near Noida Sector 18, or a therapist at your home in Noida, Extension or Greater Noida. Russian & Thai therapists, ₹1,499. Ask today's slots on WhatsApp.",
   keywords: [
     "spa in noida",
     "best spa in noida",
@@ -118,7 +118,7 @@ export const metadata = {
   openGraph: {
     title: "Spa in Noida | Body Massage Near Sector 18 or at Your Home",
     description:
-      "Private rooms near Sector 18, or a therapist at your home anywhere in Noida and Greater Noida. Russian, Thai and Indian therapists. From ₹1999.",
+      "Private rooms near Sector 18, or a therapist at your home anywhere in Noida and Greater Noida. Russian, Thai and Indian therapists. From ₹1499.",
     url: PAGE_URL,
     siteName: "Luxury Russian Spa",
     images: [{ url: IMAGE_URL, width: 960, height: 639, alt: "Spa in Noida at Luxury Russian Spa" }],
@@ -128,7 +128,7 @@ export const metadata = {
     card: "summary_large_image",
     title: "Spa in Noida | Body Massage Near Sector 18 or at Your Home",
     description:
-      "Private rooms near Sector 18, or a therapist at your home anywhere in Noida and Greater Noida. Russian, Thai and Indian therapists. From ₹1999.",
+      "Private rooms near Sector 18, or a therapist at your home anywhere in Noida and Greater Noida. Russian, Thai and Indian therapists. From ₹1499.",
     images: [IMAGE_URL],
   },
 };

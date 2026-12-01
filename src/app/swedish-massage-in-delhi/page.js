@@ -6,9 +6,9 @@ const PAGE_URL = "https://www.luxuryrussianspa.com/swedish-massage-in-delhi";
 const IMAGE_URL = `https://www.luxuryrussianspa.com/images/gallery/${svc.hero}-lg.webp`;
 
 export const metadata = {
-  title: "Swedish Massage in Delhi | Gentle Full Body Spa From ₹1999",
+  title: "Swedish Massage in Delhi | Gentle Full Body Spa From ₹1499",
   description:
-    "Swedish massage in Delhi with warm oil and long, gentle strokes. Ideal for stress, sleep and a first massage. 24+ outlets or at home, ₹1,999 for 60 min.",
+    "Swedish massage in Delhi with warm oil and long, gentle strokes. Ideal for stress, sleep and a first massage. 24+ outlets or at home, ₹1,499 for 60 min.",
   keywords: [
     "swedish massage in delhi",
     "swedish massage near me",
@@ -24,8 +24,8 @@ export const metadata = {
     canonical: PAGE_URL,
   },
   openGraph: {
-    title: "Swedish Massage in Delhi - Relaxing Full Body | ₹1999",
-    description: "Swedish massage in Delhi with warm oil and long, gentle strokes. Ideal for stress, sleep and a first massage. 24+ outlets or at home, ₹1,999 for 60 min.",
+    title: "Swedish Massage in Delhi - Relaxing Full Body | ₹1499",
+    description: "Swedish massage in Delhi with warm oil and long, gentle strokes. Ideal for stress, sleep and a first massage. 24+ outlets or at home, ₹1,499 for 60 min.",
     url: PAGE_URL,
     siteName: "Luxury Russian Spa",
     images: [{ url: IMAGE_URL, alt: svc.heroAlt }],
@@ -33,8 +33,8 @@ export const metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Swedish Massage in Delhi - Relaxing Full Body | ₹1999",
-    description: "Swedish massage in Delhi with warm oil and long, gentle strokes. Ideal for stress, sleep and a first massage. 24+ outlets or at home, ₹1,999 for 60 min.",
+    title: "Swedish Massage in Delhi - Relaxing Full Body | ₹1499",
+    description: "Swedish massage in Delhi with warm oil and long, gentle strokes. Ideal for stress, sleep and a first massage. 24+ outlets or at home, ₹1,499 for 60 min.",
     images: [IMAGE_URL],
   },
 };

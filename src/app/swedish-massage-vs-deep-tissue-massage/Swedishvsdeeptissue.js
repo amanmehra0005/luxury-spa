@@ -66,7 +66,7 @@ export const faqs = [
   {
     question: "How much do Swedish and deep tissue massage cost in Delhi?",
     answer:
-      "At our Delhi outlets, both cost the same: ₹1,999 for 60 minutes. A 90-minute session at your home or hotel is ₹14,999, and the 120-minute 5-star hotel session is ₹19,999. You choose the style. The price doesn't change, and we confirm it on WhatsApp before you book.",
+      "At our Delhi outlets, both cost the same: ₹1,499 for 60 minutes, and our 120-minute 5-star hotel or in-room home session is ₹12,999. You choose the style. The price doesn't change, and we confirm it on WhatsApp before you book.",
   },
   {
     question: "Who should avoid deep tissue massage?",
@@ -85,7 +85,7 @@ const compareRows = [
   { label: "How it feels", swedish: "Soothing, warm, often sleep-inducing", deep: "Intense on knots, a \"good hurt\", then release" },
   { label: "Afterwards", swedish: "Relaxed and a bit drowsy, rarely sore", deep: "Looser, but tender for 24 to 48 hours is normal" },
   { label: "Best for", swedish: "Stress, poor sleep, first massage, general tension", deep: "Desk neck, tight shoulders, lower back stiffness, gym recovery" },
-  { label: "Price at our Delhi outlets", swedish: "₹1,999 / 60 min", deep: "₹1,999 / 60 min" },
+  { label: "Price at our Delhi outlets", swedish: "₹1,499 / 60 min", deep: "₹1,499 / 60 min" },
 ];
 
 // "Which one should you book" picker
@@ -252,9 +252,8 @@ const areaLinks = [
 ];
 
 const priceRows = [
-  { option: "Outlet in Delhi", time: "60 min", price: "₹1,999", note: "Swedish or deep tissue, same price" },
-  { option: "Home or Hotel", time: "90 min", price: "₹14,999", note: "Enough time for Swedish + deep work" },
-  { option: "5 Star Hotel Spa", time: "120 min", price: "₹19,999", note: "International therapist" },
+  { option: "Spa Outlet in Delhi", time: "60 min", price: "₹1,499", note: "Swedish or deep tissue, same price" },
+  { option: "5 Star Hotel & Home Spa", time: "120 min", price: "₹12,999", note: "International therapist, Swedish + deep work" },
 ];
 
 const cautions = [

@@ -9,10 +9,10 @@ const S = {
     heroAlt: "Traditional Thai massage on a mat at a spa in Delhi",
     badge: "Traditional Thai Massage",
     therapistChip: "Thai Therapists",
-    tagline: "Stretching, Pressure Points & No Oil, From ₹1,999",
+    tagline: "Stretching, Pressure Points & No Oil, From ₹1,499",
     heroText:
       "If you'd like to feel loose rather than sleepy, Thai massage is the one. You stay in comfortable clothes on a mat while our Thai therapists stretch you out and work on tight spots. No oil, no shower needed, and you walk out feeling lighter.",
-    schemaDescription: "Traditional Thai massage in Delhi on a mat, with stretching and pressure points and no oil. At 24+ outlets across Delhi or at your home. From ₹1999.",
+    schemaDescription: "Traditional Thai massage in Delhi on a mat, with stretching and pressure points and no oil. At 24+ outlets across Delhi or at your home. From ₹1499.",
     what: {
       title: "Thai Massage,",
       highlight: "Explained Simply",
@@ -53,7 +53,7 @@ const S = {
     checkFirst: ["A recent injury, sprain or surgery", "Back or disc problems", "Pregnancy", "Joint replacements or osteoporosis"],
     faqs: [
       { question: "What is Thai massage?", answer: "It's a traditional massage from Thailand done on a mat, in loose clothes and without oil. Your therapist uses pressure along the body and gentle assisted stretches, a bit like yoga that someone else does for you." },
-      { question: "How much does a Thai massage cost in Delhi?", answer: "A 60-minute Thai massage at our Delhi outlets is ₹1,999. A 90-minute session at your home or hotel is ₹14,999, and our 120-minute 5-star package is ₹19,999. We confirm the price on WhatsApp before you book." },
+      { question: "How much does a Thai massage cost in Delhi?", answer: "A 60-minute Thai massage at our Delhi outlets is ₹1,499, and our 120-minute 5-star hotel or home visit package is ₹12,999. We confirm the price on WhatsApp before you book." },
       { question: "Where can I get a Thai massage near me in Delhi?", answer: "We have 24+ outlets across Delhi, including Saket, Lajpat Nagar, Rajouri Garden, Karol Bagh, Rohini and Laxmi Nagar. Send us your area on WhatsApp and we'll tell you the nearest one, or book a therapist to your home." },
       { question: "Are your Thai massage therapists from Thailand?", answer: "Yes, we have Thai therapists on the team, and Indian therapists trained in the same technique. Ask for a Thai therapist when you book and we'll confirm who's free." },
       { question: "Does Thai massage hurt?", answer: "It shouldn't. Some stretches feel intense, especially if you're stiff, but your therapist will check in and go only as far as you're comfortable." },
@@ -77,10 +77,10 @@ const S = {
     hero: "g14",
     heroAlt: "Relaxing Swedish full body massage at a spa in Delhi",
     badge: "Gentle Full Body Massage",
-    tagline: "Long, Gentle Strokes for Pure Relaxation, From ₹1,999",
+    tagline: "Long, Gentle Strokes for Pure Relaxation, From ₹1,499",
     heroText:
       "If your idea of a massage is lying still, warm oil, and nobody pressing too hard, that's a Swedish massage. It's the most relaxing thing on our menu, and a lovely first massage if you've never had one.",
-    schemaDescription: "Swedish massage in Delhi with long, gentle strokes and warm oil for relaxation. At 24+ outlets across Delhi or at your home. From ₹1999.",
+    schemaDescription: "Swedish massage in Delhi with long, gentle strokes and warm oil for relaxation. At 24+ outlets across Delhi or at your home. From ₹1499.",
     what: {
       title: "Swedish Massage,",
       highlight: "Explained Simply",
@@ -120,12 +120,12 @@ const S = {
     ],
     faqs: [
       { question: "What is a Swedish massage?", answer: "It's the classic relaxing massage: warm oil, long flowing strokes and light to medium pressure over the whole body. It's designed to calm you down rather than work out deep knots." },
-      { question: "How much does a Swedish massage cost in Delhi?", answer: "A 60-minute Swedish massage at our Delhi outlets is ₹1,999. A 90-minute session at your home or hotel is ₹14,999, and our 120-minute 5-star package is ₹19,999. We confirm the price on WhatsApp first." },
+      { question: "How much does a Swedish massage cost in Delhi?", answer: "A 60-minute Swedish massage at our Delhi outlets is ₹1,499, and our 120-minute 5-star hotel or home visit package is ₹12,999. We confirm the price on WhatsApp first." },
       { question: "Where can I get a Swedish massage near me in Delhi?", answer: "At any of our 24+ outlets across Delhi, including Connaught Place, Saket, Hauz Khas, Janakpuri, Rohini and Preet Vihar. Message us your area and we'll tell you the nearest one." },
       { question: "Swedish or deep tissue, which is better?", answer: "Swedish is for relaxing; deep tissue is for stubborn knots. If you're stressed, choose Swedish. If your neck or back actually hurts, choose deep tissue, or ask for Swedish with deeper work on one area." },
       { question: "Is Swedish massage good for a first-timer?", answer: "Yes, it's what we recommend. The pressure stays gentle and your therapist will explain everything before you start." },
       { question: "Can I choose a female therapist?", answer: "Yes. Male guests can ask for a female therapist, and female guests can choose a male or female therapist. Mention it when you book." },
-      { question: "Can I get a Swedish massage at home in Delhi?", answer: "Yes. A therapist can come to your home or hotel anywhere in Delhi with towels and oils. A 90-minute home session is ₹14,999." },
+      { question: "Can I get a Swedish massage at home in Delhi?", answer: "Yes. A therapist can come to your home or hotel anywhere in Delhi with towels and oils. A 120-minute home or hotel session is ₹12,999." },
       { question: "Should I book 60 or 90 minutes?", answer: "60 minutes is plenty for a first massage. If you want the whole body done slowly with no rush, 90 minutes feels a lot more relaxed." },
     ],
     related: [
@@ -144,10 +144,10 @@ const S = {
     hero: "g31",
     heroAlt: "Aromatherapy massage oils at a spa in Delhi",
     badge: "Essential Oil Massage",
-    tagline: "Gentle Massage With Essential Oils You Choose, From ₹1,999",
+    tagline: "Gentle Massage With Essential Oils You Choose, From ₹1,499",
     heroText:
       "Some days your body is fine, it's your mind that's had enough. An aromatherapy massage pairs a slow, gentle massage with essential oils you pick yourself, like lavender to calm down or citrus to lift your mood.",
-    schemaDescription: "Aromatherapy massage in Delhi with essential oils such as lavender and lemongrass and gentle pressure. At 24+ outlets across Delhi or at your home. From ₹1999.",
+    schemaDescription: "Aromatherapy massage in Delhi with essential oils such as lavender and lemongrass and gentle pressure. At 24+ outlets across Delhi or at your home. From ₹1499.",
     what: {
       title: "Aromatherapy Massage,",
       highlight: "Explained Simply",
@@ -188,12 +188,12 @@ const S = {
     checkFirst: ["Pregnancy (some oils aren't suitable)", "Asthma or scent sensitivity", "Skin allergies or eczema", "Epilepsy"],
     faqs: [
       { question: "What is an aromatherapy massage?", answer: "It's a gentle full body massage using massage oil blended with essential oils that you choose, such as lavender, lemongrass or eucalyptus. It's mainly for relaxation and stress relief." },
-      { question: "How much does an aromatherapy massage cost in Delhi?", answer: "A 60-minute aromatherapy massage at our Delhi outlets is ₹1,999. A 90-minute session at your home or hotel is ₹14,999, and our 120-minute 5-star package is ₹19,999. We confirm the price on WhatsApp first." },
+      { question: "How much does an aromatherapy massage cost in Delhi?", answer: "A 60-minute aromatherapy massage at our Delhi outlets is ₹1,499, and our 120-minute 5-star hotel or home visit package is ₹12,999. We confirm the price on WhatsApp first." },
       { question: "Where can I get an aromatherapy massage near me in Delhi?", answer: "At any of our 24+ outlets across Delhi, including Saket, Greater Kailash, Rajouri Garden, Karol Bagh, Pitampura and Laxmi Nagar, or at your home. Message us your area to find the nearest one." },
       { question: "Which essential oils do you use?", answer: "Lavender, lemongrass and eucalyptus are the most popular, and we usually have a few others. Your therapist will let you smell them and choose before you start." },
       { question: "Is aromatherapy massage safe during pregnancy?", answer: "Some essential oils aren't suitable during pregnancy. Please check with your doctor first and tell us when you book, so we can adjust the oils or suggest something else." },
       { question: "Aromatherapy or Swedish massage, what's the difference?", answer: "The massage itself is similar: gentle and flowing. The difference is the essential oils, which add a scent you choose and make it feel even more calming." },
-      { question: "Can I book aromatherapy at home in Delhi?", answer: "Yes. Our therapist brings the oils and towels to your home or hotel anywhere in Delhi. A 90-minute home session is ₹14,999." },
+      { question: "Can I book aromatherapy at home in Delhi?", answer: "Yes. Our therapist brings the oils and towels to your home or hotel anywhere in Delhi. A 120-minute home or hotel session is ₹12,999." },
       { question: "Can I choose a female therapist?", answer: "Yes. Male guests can ask for a female therapist, and female guests can choose a male or female therapist. Mention it when you book." },
     ],
     related: [
@@ -212,10 +212,10 @@ const S = {
     hero: "g27",
     heroAlt: "Private B2B massage room at a spa in Delhi",
     badge: "Premium Private Session",
-    tagline: "A Fully Private Premium Session, From ₹1,999",
+    tagline: "A Fully Private Premium Session, From ₹1,499",
     heroText:
       "Our B2B massage is our premium full body session, done in a completely private room by a trained therapist you choose. Book it at any of our Delhi outlets, or in your home or hotel room.",
-    schemaDescription: "B2B massage in Delhi: a premium full body session in a fully private room by a trained therapist. At 24+ outlets across Delhi or at your home or hotel. From ₹1999.",
+    schemaDescription: "B2B massage in Delhi: a premium full body session in a fully private room by a trained therapist. At 24+ outlets across Delhi or at your home or hotel. From ₹1499.",
     what: {
       title: "B2B Massage,",
       highlight: "What to Expect",
@@ -235,9 +235,9 @@ const S = {
     ],
     whoTitle: "Choose How You'd Like It",
     moods: [
-      { id: "outlet", label: "At an outlet near me", emoji: "📍", pick: "B2B Massage at an Outlet", time: "60–90 min", why: "Walk into one of our 24+ Delhi outlets for a private session. We'll send the exact address once your slot is confirmed.", points: ["Private room", "Hot shower after", "From ₹1,999"] },
-      { id: "home", label: "At my home", emoji: "🏠", pick: "B2B Massage at Home", time: "90 min", why: "Our therapist comes to your home with towels and oils, so you don't have to go anywhere afterwards.", points: ["Anywhere in Delhi", "Therapist brings everything", "₹14,999 for 90 min"] },
-      { id: "hotel", label: "In my hotel room", emoji: "🏨", pick: "B2B Massage at Your Hotel", time: "90–120 min", why: "Popular with guests staying at Delhi hotels. Share your hotel and room number when you book.", points: ["Comes to your room", "Longer 5-star option", "From ₹14,999"] },
+      { id: "outlet", label: "At an outlet near me", emoji: "📍", pick: "B2B Massage at an Outlet", time: "60–90 min", why: "Walk into one of our 24+ Delhi outlets for a private session. We'll send the exact address once your slot is confirmed.", points: ["Private room", "Hot shower after", "From ₹1,499"] },
+      { id: "home", label: "At my home", emoji: "🏠", pick: "B2B Massage at Home", time: "120 min", why: "Our therapist comes to your home with towels and oils, so you don't have to go anywhere afterwards.", points: ["Anywhere in Delhi", "Therapist brings everything", "₹12,999 for 120 min"] },
+      { id: "hotel", label: "In my hotel room", emoji: "🏨", pick: "B2B Massage at Your Hotel", time: "120 min", why: "Popular with guests staying at Delhi hotels. Share your hotel and room number when you book.", points: ["Comes to your room", "5-star hotel suite option", "₹12,999 for 120 min"] },
     ],
     sessionIntro: "Here's how a B2B session goes, from booking to heading home.",
     steps: [
@@ -255,7 +255,7 @@ const S = {
     ],
     faqs: [
       { question: "What is a B2B massage?", answer: "It's our premium full body session. After a short consultation, your therapist uses warm oils and a signature full body technique with smooth, controlled movements, in a private, closed room from start to finish." },
-      { question: "How much does a B2B massage cost in Delhi?", answer: "A 60-minute session at our Delhi outlets is ₹1,999. A 90-minute session at your home or hotel is ₹14,999, and our 120-minute 5-star package is ₹19,999. We confirm the price on WhatsApp before you book." },
+      { question: "How much does a B2B massage cost in Delhi?", answer: "A 60-minute session at our Delhi outlets is ₹1,499, and our 120-minute 5-star hotel or home visit package is ₹12,999. We confirm the price on WhatsApp before you book." },
       { question: "Where can I get a B2B massage in Delhi?", answer: "At any of our 24+ outlets across Delhi, including Connaught Place, Karol Bagh, Dwarka, Saket and Lajpat Nagar, or at your home or hotel. Message us your area and we'll tell you the nearest option." },
       { question: "Is B2B massage legal in India?", answer: "Yes, when it's offered by a professional, licensed spa as a wellness treatment and follows proper hygiene and conduct standards. Our guide on whether B2B massage is legal in India explains it in more detail." },
       { question: "Can I book a B2B massage at my hotel in Delhi?", answer: "Yes. We regularly serve guests at Delhi hotels, including The Park in Connaught Place, The Suryaa in New Friends Colony and Novotel in Aerocity. Share your hotel and room number when booking." },

@@ -32,12 +32,12 @@ export const faqs = [
   {
     question: "How much is a full body massage in Delhi?",
     answer:
-      "A 60-minute full body massage at our outlets starts at ₹1,999. A 90-minute session at your home or hotel is ₹14,999, and the 120-minute 5-star hotel package is ₹19,999. We tell you the price on WhatsApp before you book, and nothing is added later.",
+      "A 60-minute full body massage at our outlets starts at ₹1,499, and our 120-minute 5-star hotel or in-room home package is ₹12,999. We tell you the price on WhatsApp before you book, and nothing is added later.",
   },
   {
     question: "Can I get a full body massage at home in Delhi?",
     answer:
-      "Yes. Our home service covers most of Delhi NCR. A 90-minute full body massage at home costs ₹14,999. The therapist brings fresh towels and oils, so all you need is a quiet room with a little space.",
+      "Yes. Our home service covers most of Delhi NCR. A 120-minute full body massage at home costs ₹12,999. The therapist brings fresh towels and oils, so all you need is a quiet room with a little space.",
   },
   {
     question: "Where can I find a full body massage near me in Delhi?",
@@ -158,7 +158,7 @@ const heroChips = [
 ];
 
 const quickFacts = [
-  { value: "₹1,999", label: "Starting Price", note: "60-minute session" },
+  { value: "₹1,499", label: "Starting Price", note: "60-minute session" },
   { value: "24+", label: "Outlets", note: "Across Delhi NCR" },
   { value: "60–120", label: "Minutes", note: "Pick your session" },
   { value: "₹0", label: "Hidden Charges", note: "Price fixed before you book" },
@@ -177,27 +177,26 @@ const ways = [
   {
     icon: Leaf,
     title: "At an Outlet",
-    price: "From ₹1,999",
+    price: "From ₹1,499",
     text: "Walk into one of our 24+ outlets across Delhi NCR. You get a private room, a hot shower after, and no waiting around.",
   },
   {
     icon: Home,
     title: "At Home",
-    price: "₹14,999 / 90 min",
+    price: "₹12,999 / 120 min",
     text: "A full body massage home service in Delhi. The therapist brings towels and oils, and you don't have to go anywhere afterwards.",
   },
   {
     icon: Hotel,
     title: "At Your Hotel",
-    price: "₹14,999–₹19,999",
-    text: "Staying in Delhi? Send your hotel and room number and we'll come up. Longer 5-star sessions are 120 minutes.",
+    price: "₹12,999 / 120 min",
+    text: "Staying in Delhi? Send your hotel and room number and we'll come up for a full 120-minute session.",
   },
 ];
 
 const priceRows = [
-  { option: "Outlet", time: "60 min", price: "₹1,999", note: "Private room, hot shower after" },
-  { option: "Home or Hotel", time: "90 min", price: "₹14,999", note: "Therapist comes to you" },
-  { option: "5 Star Hotel Spa", time: "120 min", price: "₹19,999", note: "International therapist" },
+  { option: "Spa Outlet", time: "60 min", price: "₹1,499", note: "Private room, hot shower after" },
+  { option: "5 Star Hotel & Home Spa", time: "120 min", price: "₹12,999", note: "International therapist comes to you" },
 ];
 
 const visitSteps = [
@@ -405,7 +404,7 @@ export default function Fullbodypage() {
           </h1>
 
           <p className="mt-5 font-title text-lg sm:text-2xl text-white">
-            At Our Outlets, Your Home or Your Hotel, From ₹1,999
+            At Our Outlets, Your Home or Your Hotel, From ₹1,499
           </p>
 
           <p className="mt-5 mx-auto max-w-2xl text-sm sm:text-base leading-relaxed text-white/85">
@@ -764,7 +763,8 @@ export default function Fullbodypage() {
           </div>
           <p className="mt-8 text-center text-sm text-bodycolor">
             Looking for something different? Compare with our <a href="/b2b-massage-in-delhi" className={linkClass}>B2B massage</a>,{" "}
-            <a href="/sandwich-massage" className={linkClass}>sandwich massage</a> or{" "}
+            <a href="/sandwich-massage" className={linkClass}>sandwich massage</a>,{" "}
+            <a href="/full-body-massage-in-aerocity" className={linkClass}>full body massage in Aerocity</a> or{" "}
             <a href="/couple-massage" className={linkClass}>couple massage</a>, or browse <a href="/massage-in-delhi" className={linkClass}>every massage in Delhi</a> we offer.
           </p>
         </div>

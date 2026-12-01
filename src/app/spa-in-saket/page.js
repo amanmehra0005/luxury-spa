@@ -4,9 +4,9 @@ import locations from "../components/locations";
 const loc = locations["saket"];
 
 export const metadata = {
-  title: "Russian Spa in Saket | Best Body Massage From ₹1999",
+  title: "Russian Spa in Saket | Best Body Massage From ₹1499",
   description:
-    "Best spa in Saket for full body & body massage near Select Citywalk. Certified therapists, hygienic private rooms, home & hotel spa. Book from ₹1999!",
+    "Best spa in Saket for full body & body massage near Select Citywalk. Certified therapists, hygienic private rooms, home & hotel spa. Book from ₹1499!",
   keywords: [
     "spa in saket",
     "best spa in saket",
@@ -29,7 +29,7 @@ export const metadata = {
   openGraph: {
     title: "Spa in Saket - Best Body Massage Near Select Citywalk | Luxury Russian Spa",
     description:
-      "Best spa in Saket for full body & body massage near Select Citywalk. Certified therapists, hygienic private rooms, home & hotel spa. Book from ₹1999!",
+      "Best spa in Saket for full body & body massage near Select Citywalk. Certified therapists, hygienic private rooms, home & hotel spa. Book from ₹1499!",
     images: ["https://www.luxuryrussianspa.com/images/steptodown.com800611.jpg"],
     type: "website",
     url: "https://www.luxuryrussianspa.com/spa-in-saket",

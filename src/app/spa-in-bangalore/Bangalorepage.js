@@ -39,7 +39,7 @@ export const faqs = [
   {
     question: "What are your spa charges in Bangalore?",
     answer:
-      "A 90-minute massage in your hotel room is ₹14,999 and the 120-minute 5-star package with an international therapist is ₹19,999. For a home spa, the price depends on your area and how long you want the session, so we confirm it on WhatsApp before booking. There are no extra charges added later.",
+      "Our 120-minute 5-star hotel or in-room hotel package with an international therapist is ₹12,999. For a home spa, the price depends on your area and how long you want the session, so we confirm it on WhatsApp before booking. There are no extra charges added later.",
   },
   {
     question: "How does home spa in Bangalore work?",
@@ -178,16 +178,16 @@ const pricingPlans = [
   },
   {
     title: "Hotel Room Spa",
-    price: "₹14,999",
-    period: "90 min",
+    price: "₹12,999",
+    period: "120 min",
     description: "In your room at a Bangalore hotel",
-    features: ["Oil, Cream or Dry Massage", "Private Session", "Complimentary Refreshments", "90 min Session"],
+    features: ["Oil, Cream or Dry Massage", "Private Session", "Complimentary Refreshments", "120 min Session"],
     icon: Hotel,
     popular: true,
   },
   {
     title: "5 Star Hotel Spa",
-    price: "₹19,999",
+    price: "₹12,999",
     period: "120 min",
     description: "Two full hours with an international therapist",
     features: ["International Therapists", "5-Star Property", "Aromatherapy Oils", "120 min Session"],

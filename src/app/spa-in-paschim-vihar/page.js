@@ -4,9 +4,9 @@ import locations from "../components/locations";
 const loc = locations["paschim-vihar"];
 
 export const metadata = {
-  title: "Russian Spa in Paschim Vihar | Full Body Massage From ₹1999",
+  title: "Russian Spa in Paschim Vihar | Full Body Massage From ₹1499",
   description:
-    "Best spa in Paschim Vihar for full body & body massage near the metro. Certified therapists, hygienic private rooms, home & hotel spa. Book from ₹1999!",
+    "Best spa in Paschim Vihar for full body & body massage near the metro. Certified therapists, hygienic private rooms, home & hotel spa. Book from ₹1499!",
   keywords: [
     "spa in paschim vihar",
     "best spa in paschim vihar",
@@ -27,7 +27,7 @@ export const metadata = {
   openGraph: {
     title: "Best Spa in Paschim Vihar - Full Body Massage | Luxury Russian Spa",
     description:
-      "Best spa in Paschim Vihar for full body & body massage near the metro. Certified therapists, hygienic private rooms, home & hotel spa. Book from ₹1999!",
+      "Best spa in Paschim Vihar for full body & body massage near the metro. Certified therapists, hygienic private rooms, home & hotel spa. Book from ₹1499!",
     images: ["https://www.luxuryrussianspa.com/images/fpkdl.com_960_1758982753_woman-getting-back-massage-from-female-masseur_23-2150461424.jpg"],
     type: "website",
     url: "https://www.luxuryrussianspa.com/spa-in-paschim-vihar",

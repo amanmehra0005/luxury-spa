@@ -33,7 +33,7 @@ const serviceSchema = {
   url: PAGE_URL,
   image: IMAGE_URL,
   description:
-    "Full body massage in Delhi at 24+ outlets across Delhi NCR, with home and hotel visits. Russian, Thai and Indian therapists. From ₹1999.",
+    "Full body massage in Delhi at 24+ outlets across Delhi NCR, with home and hotel visits. Russian, Thai and Indian therapists. From ₹1499.",
   provider: {
     "@type": "Organization",
     name: "Luxury Russian Spa",
@@ -47,9 +47,8 @@ const serviceSchema = {
     { "@type": "City", name: "Noida" },
   ],
   offers: [
-    { "@type": "Offer", name: "Full body massage at outlet, 60 min", price: "1999", priceCurrency: "INR" },
-    { "@type": "Offer", name: "Full body massage at home or hotel, 90 min", price: "14999", priceCurrency: "INR" },
-    { "@type": "Offer", name: "5 star hotel spa, 120 min", price: "19999", priceCurrency: "INR" },
+    { "@type": "Offer", name: "Full body massage at outlet, 60 min", price: "1499", priceCurrency: "INR" },
+    { "@type": "Offer", name: "5 star hotel and home spa, 120 min", price: "12999", priceCurrency: "INR" },
   ],
 };
 
@@ -131,7 +130,7 @@ export const metadata = {
     canonical: PAGE_URL,
   },
   openGraph: {
-    title: "Full Body Massage in Delhi | 24+ Outlets & Home Service From ₹1999",
+    title: "Full Body Massage in Delhi | 24+ Outlets & Home Service From ₹1499",
     description:
       "Head to toe, in a private room or at your home. Russian, Thai and Indian therapists across Delhi NCR. Price confirmed on WhatsApp before you book.",
     url: PAGE_URL,
@@ -141,7 +140,7 @@ export const metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Full Body Massage in Delhi | 24+ Outlets & Home Service From ₹1999",
+    title: "Full Body Massage in Delhi | 24+ Outlets & Home Service From ₹1499",
     description:
       "Head to toe, in a private room or at your home. Russian, Thai and Indian therapists across Delhi NCR. Price confirmed on WhatsApp before you book.",
     images: [IMAGE_URL],

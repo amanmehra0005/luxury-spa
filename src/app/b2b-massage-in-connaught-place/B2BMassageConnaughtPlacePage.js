@@ -77,20 +77,20 @@ const processSteps = [
 ];
 
 const pricingPlans = [
-  { title: "B2B Outlet", price: "₹2999", desc: "A private session at our Connaught Place outlet, close to Rajiv Chowk.", features: ["Signature B2B Technique", "Premium Oils", "Private Room", "60 min Session"], icon: <FaSpa className="text-amber-500" />, highlight: false, badge: "Starter" },
-  { title: "Home B2B Spa", price: "₹18000", desc: "The same service delivered to your home anywhere near C.P. and Central Delhi.", features: ["Signature B2B Technique", "Private Setting", "Aromatherapy Add-on", "90 min Session"], icon: <FaHotel className="text-amber-500" />, highlight: true, badge: "Most Popular" },
-  { title: "5 Star Hotel B2B Spa", price: "₹22000", desc: "A longer, more thorough session at your hotel near Connaught Place.", features: ["Foreign Therapist", "Private Suite", "Facial Add-on", "120 min Session"], icon: <FaCrown className="text-amber-500" />, highlight: false, badge: "Luxury" },
+  { title: "B2B Outlet", price: "₹1,499", desc: "A private session at our Connaught Place outlet, close to Rajiv Chowk.", features: ["Signature B2B Technique", "Premium Oils", "Private Room", "60 min Session"], icon: <FaSpa className="text-amber-500" />, highlight: false, badge: "Starter" },
+  { title: "Home B2B Spa", price: "₹12,999", desc: "The same service delivered to your home anywhere near C.P. and Central Delhi.", features: ["Signature B2B Technique", "Private Setting", "Aromatherapy Add-on", "120 min Session"], icon: <FaHotel className="text-amber-500" />, highlight: true, badge: "Most Popular" },
+  { title: "5 Star Hotel B2B Spa", price: "₹12,999", desc: "A longer, more thorough session at your hotel near Connaught Place.", features: ["Foreign Therapist", "Private Suite", "Facial Add-on", "120 min Session"], icon: <FaCrown className="text-amber-500" />, highlight: false, badge: "Luxury" },
 ];
 
 const faqs = [
-  { question: "What is the first visit offer for B2B massage in Connaught Place?", answer: "Our B2B massage in Connaught Place starts at ₹2999 for a first-visit outlet session, close to Rajiv Chowk Metro." },
+  { question: "What is the first visit offer for B2B massage in Connaught Place?", answer: "Our B2B massage in Connaught Place starts at ₹1,499 for a first-visit outlet session, close to Rajiv Chowk Metro." },
   { question: "Is your B2B massage spa near Rajiv Chowk Metro Station?", answer: "Yes, our Connaught Place outlet is a short walk from Rajiv Chowk Metro Station, the Blue and Yellow Line interchange." },
   { question: "Is B2B massage legal in India?", answer: "B2B massage is a legal wellness treatment in India when offered by a professional, licensed spa following proper hygiene and conduct standards. Read our detailed guide for the full picture." },
   { question: "What is B2B massage and how is it different from a regular massage?", answer: "B2B massage is a specialised full body therapy performed with premium oils and smooth, controlled movements, designed for deeper relaxation than a standard massage." },
   { question: "Do you have Russian or other foreign therapists for B2B massage in Connaught Place?", answer: "Yes, our Russian, Thai, and Uzbek therapists are available for B2B sessions alongside our experienced Indian staff, from ₹2,800 depending on the package." },
   { question: "Can I book a night B2B massage appointment in Connaught Place?", answer: "Yes, evening and night appointments can be booked in advance through our 24/7 WhatsApp and Telegram help desk." },
   { question: "Do you offer B2B massage at hotels near Connaught Place?", answer: "Yes, we regularly serve guests staying at hotels around C.P. — just share your hotel and room details when booking." },
-  { question: "How much does a B2B massage cost in Connaught Place?", answer: "A B2B massage at our Connaught Place outlet starts from ₹2999 for the first visit. Home and hotel packages start from ₹18,000 depending on duration." },
+  { question: "How much does a B2B massage cost in Connaught Place?", answer: "A B2B massage at our Connaught Place outlet starts from ₹1,499. Home and 5-star hotel packages are ₹12,999 for a 120-minute session." },
   { question: "How long does a B2B massage session last?", answer: "Our standard B2B massage session runs 60 minutes at the outlet, with 90-minute home spa and 120-minute hotel spa options available for a longer, more thorough session." },
   { question: "What is the difference between B2B massage and a full body massage?", answer: "B2B massage is a signature full body technique focused on deep relaxation, while a full body massage is a broader head-to-toe session using hands-only technique. Both are available at our Connaught Place outlet." },
   { question: "What oils are used during a B2B massage session?", answer: "We use premium, aromatherapy-grade massage oils selected for skin comfort and smooth, controlled movement throughout the session — your therapist can adjust based on any preference or sensitivity." },
@@ -115,7 +115,7 @@ export default function B2BMassageConnaughtPlacePage() {
               B2B Massage in <span className="text-amber-700">Connaught Place</span> Near Rajiv Chowk
             </h1>
             <p className="mt-4 max-w-2xl text-lg leading-relaxed text-gray-700">
-              Our B2B massage in Connaught Place brings genuine B2B therapy to Central Delhi's busiest district — a short walk from Rajiv Chowk Metro, performed by trained therapists in a fully private room. First visit from ₹2999.
+              Our B2B massage in Connaught Place brings genuine B2B therapy to Central Delhi's busiest district — a short walk from Rajiv Chowk Metro, performed by trained therapists in a fully private room. First visit from ₹1,499.
             </p>
             <div className="mt-6 flex flex-wrap gap-3">
               <a href="https://wa.me/919990193385?text=Hi!%20How%20can%20I%20book%20an%20appointment%20at%20your%205-star%20hotel%20spa%20outlets%3A%20The%20Suryaa%20(NFC)%2C%20The%20Park%20(CP)%20or%20Novotel%20(Aerocity)%3F%20Please%20send%20me%20today%27s%20offer." className="inline-flex items-center gap-2 rounded-full bg-amber-600 px-6 py-3 font-semibold text-white shadow-lg transition hover:bg-amber-700">
@@ -142,7 +142,7 @@ export default function B2BMassageConnaughtPlacePage() {
             </div>
             <div className="absolute -bottom-5 -left-5 rounded-2xl border border-amber-200 bg-white/95 px-4 py-3 shadow-lg">
               <p className="text-sm text-gray-600">Starting from</p>
-              <p className="font-semibold text-amber-700">₹2999 first visit</p>
+              <p className="font-semibold text-amber-700">₹1,499 first visit</p>
             </div>
           </div>
         </div>

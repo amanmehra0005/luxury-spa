@@ -86,7 +86,6 @@ export default function HomeOurExperts() {
                 src={item.image}
                 alt={item.alt}
                 fill
-                unoptimized
                 sizes="(max-width: 768px) 50vw, 25vw"
                 className="object-cover object-center transition-transform duration-700 group-hover:scale-105"
               />

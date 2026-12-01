@@ -7,7 +7,7 @@ const pricingPlans = [
   {
     title: "Spa Outlet Session",
     tagline: "First Visit Offer & Regular Visits",
-    price: "₹1,999",
+    price: "₹1,499",
     period: "starting rate / 60 min",
     duration: "60 Min",
     description: "Ideal if you want quick muscle relief and stress release at one of our private Delhi outlets.",
@@ -24,7 +24,7 @@ const pricingPlans = [
   {
     title: "5-Star Hotel & Home Spa",
     tagline: "Luxury In-Room Experience",
-    price: "₹14,999",
+    price: "₹12,999",
     period: "all-inclusive / 90 min",
     duration: "90 Min",
     popular: true,
@@ -43,7 +43,7 @@ const pricingPlans = [
   {
     title: "VIP Presidential Spa",
     tagline: "Exclusive Russian & International Therapists",
-    price: "₹19,999",
+    price: "₹12,999",
     period: "luxury VIP / 120 min",
     duration: "120 Min",
     description: "Our most indulgent session: international therapists, a complete therapy and total privacy.",
@@ -77,7 +77,7 @@ export default function HomePricing() {
           highlight="Spa Prices in Delhi"
           text={
             <>
-              Transparent pricing starting from just ₹1,999. Choose from outlet sessions, in-room 5-star hotel
+              Transparent pricing starting from just ₹1,499. Choose from outlet sessions, in-room 5-star hotel
               appointments and private home spa services. See our complete{" "}
               <a href="/spa-price-in-delhi" className="font-semibold text-amber-700 underline underline-offset-4">
                 spa price in Delhi

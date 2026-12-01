@@ -40,9 +40,8 @@ const serviceSchema = {
   },
   areaServed: ["Delhi", "New Delhi", "Delhi NCR", "Noida", "Gurgaon"],
   offers: [
-    { "@type": "Offer", name: "Spa Outlet – 60 min", price: "1999", priceCurrency: "INR" },
-    { "@type": "Offer", name: "Hotel Outlet – 90 min", price: "14999", priceCurrency: "INR" },
-    { "@type": "Offer", name: "5 Star Hotel Spa – 120 min", price: "19999", priceCurrency: "INR" },
+    { "@type": "Offer", name: "Spa Outlet – 60 min", price: "1499", priceCurrency: "INR" },
+    { "@type": "Offer", name: "5 Star Hotel & Home Spa – 120 min", price: "12999", priceCurrency: "INR" },
   ],
 };
 
@@ -54,7 +53,7 @@ export const metadata = {
     canonical: PAGE_URL,
   },
   openGraph: {
-    title: "Massage in Delhi | Spa, Home & Hotel Massage From ₹1999",
+    title: "Massage in Delhi | Spa, Home & Hotel Massage From ₹1499",
     description:
       "Every massage in one place: full body, couple, Thai, deep tissue and more, at our outlets, your hotel or your home. See prices and book on WhatsApp.",
     url: PAGE_URL,
@@ -64,7 +63,7 @@ export const metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Massage in Delhi | Spa, Home & Hotel Massage From ₹1999",
+    title: "Massage in Delhi | Spa, Home & Hotel Massage From ₹1499",
     description:
       "Every massage in one place: full body, couple, Thai, deep tissue and more, at our outlets, your hotel or your home. See prices and book on WhatsApp.",
     images: [IMAGE_URL],

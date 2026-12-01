@@ -48,7 +48,7 @@ const spaSchema = {
 export const metadata = {
   title: "Russian Spa in Lajpat Nagar At Just ₹1499 | Book Now",
   description:
-    "Best Russian Spa in Lajpat Nagar near Central Market & Metro Gate 2. Certified Russian & European therapists, private hot rain shower & ₹1499 first visit offer. Open 24/7. Book on WhatsApp!",
+    "Best Russian Spa in Lajpat Nagar near Central Market & Metro Gate 2. Certified Russian therapists, hot shower & ₹1499 welcome offer. Open 24/7!",
   keywords: [
     "russian spa in lajpat nagar",
     "spa in lajpat nagar",

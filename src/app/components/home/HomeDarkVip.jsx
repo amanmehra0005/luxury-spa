@@ -19,7 +19,6 @@ export default function HomeDarkVip() {
             src="/images/spaexpert3.webp"
             alt="Get Full Body Massage in Delhi By Russian Therapists"
             fill
-            unoptimized
             sizes="(max-width: 1024px) 100vw, 50vw"
             className="object-cover object-top transition-transform duration-700 group-hover:scale-105"
           />

@@ -57,7 +57,7 @@ const faqs = [
   {
     question: "How much does a Russian spa session cost compared to a normal spa?",
     answer:
-      "Normal massage parlours charge ₹1,000–₹2,000 for basic sessions with shared bathrooms. Luxury Russian Spa outlets offer introductory First Visit Offers from just ₹1,499 including a private suite with an attached hot shower. VIP hotel sessions with Russian therapists start from ₹14,999.",
+      "Normal massage parlours charge ₹1,000–₹2,000 for basic sessions with shared bathrooms. Luxury Russian Spa outlets offer introductory First Visit Offers from just ₹1,499 including a private suite with an attached hot shower. VIP hotel sessions with Russian therapists start from ₹12,999.",
   },
   {
     question: "What unique therapies are offered at Russian Spas in Delhi?",

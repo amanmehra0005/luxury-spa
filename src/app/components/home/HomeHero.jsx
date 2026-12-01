@@ -30,7 +30,7 @@ export default function HomeHero() {
             id="home-hero-heading"
             className="pt-6 font-serif text-2xl sm:text-3xl md:text-[38px] lg:text-[42px] leading-[1.18] text-white font-bold tracking-tight drop-shadow-sm"
           >
-            Best Russian Spa in Delhi for Body
+            Best Russian Spa in Delhi for Body{" "}
             <br />
             Massage &amp; Relaxation
           </h1>

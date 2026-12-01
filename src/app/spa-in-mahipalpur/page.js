@@ -4,9 +4,9 @@ import locations from "../components/locations";
 const loc = locations["mahipalpur"];
 
 export const metadata = {
-  title: "Russian Spa in Mahipalpur (24/7 Open) | Near Airport ₹1999",
+  title: "Russian Spa in Mahipalpur (24/7 Open) | Near Airport ₹1499",
   description:
-    "Best spa in Mahipalpur for massage, body massage & russian spa near IGI Airport. Certified therapists, hygienic private rooms, hotel & home spa. Book from ₹1999!",
+    "Best spa in Mahipalpur for massage, body massage & russian spa near IGI Airport. Certified therapists, hygienic private rooms, hotel & home spa. Book from ₹1499!",
   keywords: [
     "spa in mahipalpur",
     "best spa in mahipalpur",
@@ -31,7 +31,7 @@ export const metadata = {
   openGraph: {
     title: "Best Spa in Mahipalpur - Massage Near IGI Airport | Luxury Russian Spa",
     description:
-      "Best spa in Mahipalpur for massage, body massage & russian spa near IGI Airport. Certified therapists, hygienic private rooms, hotel & home spa. Book from ₹1999!",
+      "Best spa in Mahipalpur for massage, body massage & russian spa near IGI Airport. Certified therapists, hygienic private rooms, hotel & home spa. Book from ₹1499!",
     images: ["https://www.luxuryrussianspa.com/images/fpkdl.com_960_1758982753_woman-getting-back-massage-from-female-masseur_23-2150461424.jpg"],
     type: "website",
     url: "https://www.luxuryrussianspa.com/spa-in-mahipalpur",

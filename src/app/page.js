@@ -3,7 +3,7 @@ import HomeClient from "./HomeClient";
 export const metadata = {
   title: "Luxury Russian Spa in Delhi | Full Body Massage From ₹1499",
   description:
-    "Experience premier Russian spa in Delhi with certified Russian & Indian therapists across 12+ luxury outlets & 5-star hotel visits in Aerocity, Lajpat Nagar & Mahipalpur. First visit @ ₹1499.",
+    "Premier Russian spa in Delhi with certified Russian & Indian therapists across 12+ outlets & 5-star hotels in Aerocity & Lajpat Nagar. First visit ₹1499.",
 
   keywords: [
     "russian spa in delhi",

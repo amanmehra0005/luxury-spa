@@ -33,7 +33,7 @@ export const faqs = [
   {
     question: "How much does a massage cost?",
     answer:
-      "A 60-minute massage at any outlet is ₹1,999. A 90-minute session at home or in a hotel is ₹14,999, and our 120-minute 5-star package is ₹19,999. The price is the same at every outlet, and we confirm it on WhatsApp before you book.",
+      "A 60-minute massage at any outlet is ₹1,499, and our 120-minute 5-star hotel or in-room home spa package is ₹12,999. The price is the same at every outlet, and we confirm it on WhatsApp before you book.",
   },
   {
     question: "Are you open 24/7?",
@@ -396,7 +396,7 @@ export default function Abpage() {
               What we <span className="italic text-primary">do</span>
             </h2>
             <p className="mt-3 text-sm text-bodycolor">
-              Every massage is ₹1,999 for 60 minutes at our outlets. See the full{" "}
+              Every massage is ₹1,499 for 60 minutes at our outlets. See the full{" "}
               <a href="/spa-price-in-delhi" className={linkClass}>spa price list</a> for home and hotel rates.
             </p>
             <ul className="mt-6 grid grid-cols-2 gap-x-6">

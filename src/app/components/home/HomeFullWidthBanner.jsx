@@ -32,7 +32,7 @@ export default function HomeFullWidthBanner() {
         {/* Main Heading from image */}
         <h2 className="font-title text-2xl sm:text-3xl md:text-4xl lg:text-[2.65rem] font-bold text-white tracking-tight leading-snug sm:leading-tight max-w-6xl">
           Premium Hotel And Home Spa in Delhi with Foreigner Staff at{" "}
-          <span className="text-[#fdc28c]">Only ₹14,999</span>
+          <span className="text-[#fdc28c]">Only ₹12,999</span>
         </h2>
 
         {/* Features Row with Green Checkmarks */}

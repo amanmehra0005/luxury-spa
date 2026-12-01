@@ -51,7 +51,7 @@ const faqs = [
   {
     question: "How much does a spa session cost in Connaught Place?",
     answer:
-      "Our introductory first-visit offer starts from just ₹1499 for a 60-minute full body massage in a private suite with an attached hot shower. Standard outlet sessions range from ₹2,499 to ₹4,999, while in-room 5-star hotel visits start at ₹14,999 for 90 minutes with certified Russian therapists.",
+      "Our introductory first-visit offer starts from just ₹1,499 for a 60-minute full body massage in a private suite with an attached hot shower. Standard outlet sessions range from ₹2,499 to ₹4,999, while in-room 5-star hotel visits are ₹12,999 for 120 minutes with certified Russian therapists.",
   },
   {
     question: "Can I book a therapist to visit my hotel in Connaught Place?",
@@ -306,9 +306,9 @@ export default function CPSpaBlogPage() {
                         </tr>
                         <tr>
                           <td className="p-4 font-medium text-gray-900">5-Star In-Room Hotel Visit</td>
-                          <td className="p-4">90 Min</td>
+                          <td className="p-4">120 Min</td>
                           <td className="p-4">Russian / International</td>
-                          <td className="p-4 font-semibold">₹14,999</td>
+                          <td className="p-4 font-semibold">₹12,999</td>
                         </tr>
                       </tbody>
                     </table>

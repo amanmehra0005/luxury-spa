@@ -14,7 +14,6 @@ export default function HomeLajpatDeepRelaxation() {
         src="/images/fpkdl.com_960_1758980912_relaxing-spa-area-with-lounge-chairs-pool-waterfall_1189569-10802.jpg"
         alt="Lush tropical spa sanctuary in Delhi NCR - Luxury Russian Spa"
         fill
-        unoptimized
         sizes="100vw"
         className="object-cover object-center opacity-30 mix-blend-multiply"
       />
@@ -44,7 +43,6 @@ export default function HomeLajpatDeepRelaxation() {
                 src="/images/aa.webp"
                 alt="Russian therapist in Lajpat Nagar at Luxury Russian Spa"
                 fill
-                unoptimized
                 sizes="(max-width: 1024px) 100vw, 40vw"
                 className="object-cover object-top transition-transform duration-700 group-hover:scale-105"
               />

@@ -77,20 +77,20 @@ const processSteps = [
 ];
 
 const pricingPlans = [
-  { title: "Deep Tissue Outlet", price: "₹1999", desc: "A focused first session at our Karol Bagh outlet — firm pressure, warm oils, full privacy.", features: ["Firm Pressure Technique", "Trigger Point Focus", "Warm Oil Massage", "60 min Session"], icon: <FaSpa className="text-amber-500" />, highlight: false, badge: "Starter" },
-  { title: "Home Deep Tissue Spa", price: "₹14999", desc: "The same firm technique delivered to your home anywhere near Karol Bagh or Central Delhi.", features: ["Firm Pressure Technique", "Private Setting", "Aromatherapy Add-on", "90 min Session"], icon: <FaHotel className="text-amber-500" />, highlight: true, badge: "Most Popular" },
-  { title: "5 Star Hotel Deep Tissue", price: "₹19999", desc: "A longer, more thorough deep tissue session at your hotel with added treatments.", features: ["Foreign Therapist", "Private Suite", "Facial Session", "120 min Session"], icon: <FaCrown className="text-amber-500" />, highlight: false, badge: "Luxury" },
+  { title: "Deep Tissue Outlet", price: "₹1,499", desc: "A focused first session at our Karol Bagh outlet — firm pressure, warm oils, full privacy.", features: ["Firm Pressure Technique", "Trigger Point Focus", "Warm Oil Massage", "60 min Session"], icon: <FaSpa className="text-amber-500" />, highlight: false, badge: "Starter" },
+  { title: "Home Deep Tissue Spa", price: "₹12,999", desc: "The same firm technique delivered to your home anywhere near Karol Bagh or Central Delhi.", features: ["Firm Pressure Technique", "Private Setting", "Aromatherapy Add-on", "120 min Session"], icon: <FaHotel className="text-amber-500" />, highlight: true, badge: "Most Popular" },
+  { title: "5 Star Hotel Deep Tissue", price: "₹12,999", desc: "A longer, more thorough deep tissue session at your hotel with added treatments.", features: ["Foreign Therapist", "Private Suite", "Facial Session", "120 min Session"], icon: <FaCrown className="text-amber-500" />, highlight: false, badge: "Luxury" },
 ];
 
 const faqs = [
-  { question: "What is the first visit offer for deep tissue massage in Karol Bagh?", answer: "Our deep tissue massage in Karol Bagh starts at just ₹1999 for a first-visit outlet session — a good way to see if the technique suits you before booking anything longer." },
+  { question: "What is the first visit offer for deep tissue massage in Karol Bagh?", answer: "Our deep tissue massage in Karol Bagh starts at just ₹1,499 for a first-visit outlet session — a good way to see if the technique suits you before booking anything longer." },
   { question: "Is your deep tissue massage spa near Karol Bagh Metro Station?", answer: "Yes, our outlet is a short walk from Karol Bagh Metro Station on the Blue Line, easy to reach from Rajendra Place, Patel Nagar, and Jhandewalan." },
   { question: "Is deep tissue massage painful?", answer: "You may feel some soreness in tight areas, but it should stay within a 'good hurt' range, never sharp. Your therapist checks in throughout and adjusts pressure to what you can actually handle." },
   { question: "How is deep tissue massage different from a regular full body massage?", answer: "A regular full body massage uses lighter, flowing strokes mainly for relaxation. Deep tissue works more slowly and with real pressure, specifically targeting chronic muscle tension and knots." },
   { question: "Do you have Russian or other foreign therapists trained in deep tissue technique?", answer: "Yes, our Russian, Thai, and Uzbek therapists are trained in deep tissue work alongside our experienced Indian staff, with sessions available from ₹2,800." },
   { question: "Can I book a night deep tissue massage appointment in Karol Bagh?", answer: "Yes, evening and night appointments can be booked in advance through our 24/7 WhatsApp and Telegram help desk, subject to therapist availability." },
   { question: "Do you offer home deep tissue massage near Karol Bagh?", answer: "Yes, alongside our outlet, we send a therapist to your home anywhere in and around Karol Bagh for the same firm, focused technique." },
-  { question: "How much does a deep tissue massage cost in Karol Bagh?", answer: "A deep tissue massage at our Karol Bagh outlet starts from ₹1999 for the first visit. Home and hotel packages start from ₹14,999 depending on duration." },
+  { question: "How much does a deep tissue massage cost in Karol Bagh?", answer: "A deep tissue massage at our Karol Bagh outlet starts from ₹1,499. Home and 5-star hotel packages are ₹12,999 for a 120-minute session." },
 ];
 
 export default function DeepTissueKarolBaghPage() {
@@ -137,7 +137,7 @@ export default function DeepTissueKarolBaghPage() {
             </div>
             <div className="absolute -bottom-5 -left-5 rounded-2xl border border-amber-200 bg-white/95 px-4 py-3 shadow-lg">
               <p className="text-sm text-gray-600">Starting from</p>
-              <p className="font-semibold text-amber-700">₹1999 first visit</p>
+              <p className="font-semibold text-amber-700">₹1,499 first visit</p>
             </div>
           </div>
         </div>
@@ -187,7 +187,7 @@ export default function DeepTissueKarolBaghPage() {
                 <div className="mb-3 flex h-11 w-11 items-center justify-center rounded-xl bg-amber-50 text-xl text-amber-600"><FaSpa /></div>
                 <h3 className="text-lg font-semibold text-[#1f1a17]">Close to Karol Bagh Metro</h3>
                 <p className="mt-2 leading-relaxed text-gray-600">
-                  Easy to reach from Ajmal Khan Road, Rajendra Place, and Patel Nagar. First visit from ₹1999, home and hotel spa too.
+                  Easy to reach from Ajmal Khan Road, Rajendra Place, and Patel Nagar. First visit from ₹1,499, home and hotel spa too.
                 </p>
               </div>
 

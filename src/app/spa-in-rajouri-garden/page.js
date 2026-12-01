@@ -4,9 +4,9 @@ import locations from "../components/locations";
 const loc = locations["rajouri-garden"];
 
 export const metadata = {
-  title: "Russian Spa in Rajouri Garden | Best Body Massage From ₹1999",
+  title: "Russian Spa in Rajouri Garden | Best Body Massage From ₹1499",
   description:
-    "Best Russian Spa in Rajouri Garden near City Square Mall & Metro. Certified European therapists, private hot rain shower & ₹1499 first visit offer. Open 24/7. Book on WhatsApp!",
+    "Best Russian Spa in Rajouri Garden near City Square Mall & Metro. Certified therapists, attached hot shower & ₹1499 first visit offer. Open 24/7!",
   keywords: [
     "spa in rajouri garden",
     "best spa in rajouri garden",
@@ -27,9 +27,9 @@ export const metadata = {
     "spa near city square mall",
   ],
   openGraph: {
-    title: "Best Russian Spa in Rajouri Garden - Near City Square Mall | Luxury Russian Spa",
+    title: "Russian Spa in Rajouri Garden | Best Body Massage From ₹1499",
     description:
-      "Best Russian Spa in Rajouri Garden near City Square Mall & Metro. Certified therapists, attached private shower & ₹1499 welcome rate. Book on WhatsApp!",
+      "Best Russian Spa in Rajouri Garden near City Square Mall & Metro. Certified therapists, attached hot shower & ₹1499 first visit offer. Open 24/7!",
     images: ["https://www.luxuryrussianspa.com/images/fpkdl.com_960_1758981994_female-masseur-preparing-bed-massage-session_23-2150461390.jpg"],
     type: "website",
     url: "https://www.luxuryrussianspa.com/spa-in-rajouri-garden",

@@ -37,7 +37,7 @@ export const faqs = [
   {
     question: "How much does a couple massage cost in Delhi?",
     answer:
-      "At our outlets, a couple massage starts at ₹1,999. A 90-minute session in a hotel suite is ₹14,999, and the 120-minute 5-star package with foreign therapists is ₹19,999. We confirm the exact price for both of you on WhatsApp before you come, so there are no surprises.",
+      "At our outlets, a couple massage starts at ₹1,499 for 60 minutes, and our 120-minute 5-star hotel or in-room home spa package with foreign therapists is ₹12,999. We confirm the exact price for both of you on WhatsApp before you come, so there are no surprises.",
   },
   {
     question: "Where can I find the best couples massage near me in Delhi?",
@@ -83,7 +83,7 @@ const heroChips = [
 const quickFacts = [
   { value: "2", label: "Tables, 1 Room", note: "Just the two of you" },
   { value: "60–120", label: "Minutes", note: "Pick your session" },
-  { value: "₹1,999", label: "Starting Price", note: "No hidden charges" },
+  { value: "₹1,499", label: "Starting Price", note: "No hidden charges" },
   { value: "24+", label: "Outlets", note: "Across Delhi NCR" },
 ];
 
@@ -177,26 +177,26 @@ const occasions = [
 const pricingPlans = [
   {
     title: "Spa Outlet",
-    price: "₹1,999",
+    price: "₹1,499",
     period: "60 min",
     description: "A good place to start for your first couple massage",
     features: ["Oil, Cream or Dry Massage", "Two Therapists", "Private Couple Room", "Quick Consultation", "Shower After"],
     icon: Leaf,
   },
   {
-    title: "Hotel Outlet",
-    price: "₹14,999",
-    period: "90 min",
-    description: "A longer, more romantic session in a hotel suite",
-    features: ["Oil, Cream or Dry Massage", "Two Therapists", "Private Suite", "Complimentary Refreshments", "90 min Session"],
-    icon: Hotel,
+    title: "Home Couple Spa",
+    price: "₹12,999",
+    period: "120 min",
+    description: "A private couples session delivered to your home",
+    features: ["Oil, Cream or Dry Massage", "Two Therapists", "Fresh Linen & Warm Oils", "Complimentary Refreshments", "120 min Session"],
+    icon: Home,
     popular: true,
   },
   {
     title: "5 Star Hotel Spa",
-    price: "₹19,999",
+    price: "₹12,999",
     period: "120 min",
-    description: "The full couples spa day with foreign therapists",
+    description: "The full couples spa day in a 5-star hotel suite",
     features: ["Foreign Therapists", "5-Star Property", "Private Suite", "Aromatherapy Oils", "120 min Session"],
     icon: Star,
   },
@@ -359,7 +359,7 @@ export default function Couplepage() {
 
           <p className="mt-5 font-title text-lg sm:text-2xl text-white">
             Two Tables <span className="text-secondary" aria-hidden="true">·</span> One Room{" "}
-            <span className="text-secondary" aria-hidden="true">·</span> From ₹1,999
+            <span className="text-secondary" aria-hidden="true">·</span> From ₹1,499
           </p>
 
           <p className="mt-5 mx-auto max-w-2xl text-sm sm:text-base leading-relaxed text-white/85">

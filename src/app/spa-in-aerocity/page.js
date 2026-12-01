@@ -47,14 +47,14 @@ const spaSchema = {
 export const metadata = {
   title: "Russian Spa in Aerocity At Just ₹1499 | Open 24/7 Near Airport",
   description:
-    "Best Russian Spa in Aerocity near IGI Airport & Lemon Tree. Certified Russian & European therapists, attached hot rain shower, in-room hotel visits & ₹1499 offer. Open 24/7.",
+    "Best Russian Spa in Aerocity near IGI Airport & Lemon Tree. Certified Russian therapists, hot shower, hotel visits & ₹1499 welcome offer. Open 24/7!",
   alternates: {
     canonical: PAGE_URL,
   },
   openGraph: {
     title: "Russian Spa in Aerocity At Just ₹1499 | Open 24/7 Near Airport",
     description:
-      "Best Russian Spa in Aerocity near IGI Airport & Lemon Tree. Certified Russian & European therapists, attached hot rain shower, in-room hotel visits & ₹1499 offer. Open 24/7.",
+      "Best Russian Spa in Aerocity near IGI Airport & Lemon Tree. Certified Russian therapists, hot shower, hotel visits & ₹1499 welcome offer. Open 24/7!",
     url: PAGE_URL,
     siteName: "Luxury Russian Spa",
     images: [{ url: IMAGE_URL, width: 1920, height: 1280, alt: "Russian Spa in Aerocity at Luxury Russian Spa" }],
@@ -64,7 +64,7 @@ export const metadata = {
     card: "summary_large_image",
     title: "Russian Spa in Aerocity At Just ₹1499 | Open 24/7 Near Airport",
     description:
-      "Best Russian Spa in Aerocity near IGI Airport & Lemon Tree. Certified Russian & European therapists, attached hot rain shower, in-room hotel visits & ₹1499 offer. Open 24/7.",
+      "Best Russian Spa in Aerocity near IGI Airport & Lemon Tree. Certified Russian therapists, hot shower, hotel visits & ₹1499 welcome offer. Open 24/7!",
     images: [IMAGE_URL],
   },
 };

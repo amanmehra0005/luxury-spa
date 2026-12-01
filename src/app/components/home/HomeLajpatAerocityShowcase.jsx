@@ -54,7 +54,6 @@ export default function HomeLajpatAerocityShowcase() {
               src="/images/lajpat-recharge-ambience.jpg"
               alt="Recharge your whole body at Russian Spa in Lajpat Nagar - Premium Spa Ambience"
               fill
-              unoptimized
               sizes="(max-width: 1024px) 100vw, 50vw"
               className="object-cover object-center transition-transform duration-700 group-hover:scale-105"
             />
@@ -71,7 +70,6 @@ export default function HomeLajpatAerocityShowcase() {
               src="/images/aerocity-5star-experience.jpg"
               alt="Russian Spa in Aerocity Delhi 5 Star Hotel Spa Experience"
               fill
-              unoptimized
               sizes="(max-width: 1024px) 100vw, 50vw"
               className="object-cover object-center transition-transform duration-700 group-hover:scale-105"
             />

@@ -4,9 +4,9 @@ import locations from "../components/locations";
 const loc = locations["rohini"];
 
 export const metadata = {
-  title: "Russian Spa in Rohini | Best Full Body Massage From ₹1999",
+  title: "Russian Spa in Rohini | Best Full Body Massage From ₹1499",
   description:
-    "Best Russian Spa in Rohini covering Sectors 3 to 24 & City Centre Mall. Certified therapists, attached private rain shower & ₹1499 first visit offer. Book on WhatsApp!",
+    "Best Russian Spa in Rohini across Sectors 3–24 & City Centre Mall. Certified therapists, private hot rain shower & ₹1499 first visit offer. Book now!",
   keywords: [
     "spa in rohini",
     "massage in rohini",
@@ -32,9 +32,9 @@ export const metadata = {
     "night spa in rohini",
   ],
   openGraph: {
-    title: "Russian Spa in Rohini (₹1499 Offer) Near City Centre Mall & Metro",
+    title: "Russian Spa in Rohini | Best Full Body Massage From ₹1499",
     description:
-      "Best Russian Spa in Rohini covering Sector 3 to 24 & City Centre Mall. Certified therapists, attached private rain shower & ₹1499 first visit offer. Book on WhatsApp!",
+      "Best Russian Spa in Rohini across Sectors 3–24 & City Centre Mall. Certified therapists, private hot rain shower & ₹1499 first visit offer. Book now!",
     images: ["https://www.luxuryrussianspa.com/images/fpkdl.com_960_1758981900_woman-getting-back-massage-from-masseur_23-2150461404.jpg"],
     type: "website",
     url: "https://www.luxuryrussianspa.com/spa-in-rohini",

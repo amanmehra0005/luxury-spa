@@ -4,8 +4,8 @@ import { WHATSAPP_URL } from "../siteContact";
 export default function HomeAboutRussian() {
   return (
     <section aria-labelledby="about-russian-heading" className="relative bg-[#2b1810] text-white py-16 md:py-24 px-4 md:px-8 overflow-hidden">
-      {/* Subtle noise / texture overlay */}
-      <div className="absolute inset-0 bg-[url('/images/noise.png')] opacity-5 mix-blend-overlay pointer-events-none" />
+      {/* Subtle radial glow overlay */}
+      <div className="absolute inset-0 bg-[radial-gradient(circle_at_top_right,rgba(156,82,50,0.18),transparent_60%)] pointer-events-none" />
 
       <div className="relative max-w-7xl mx-auto">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-16 items-start">

@@ -40,7 +40,7 @@ export const faqs = [
   {
     question: "How much does a body massage in Greater Kailash cost?",
     answer:
-      "A 60-minute body massage at our outlet is ₹1,999. A 90-minute session at your home or hotel is ₹14,999, and our 120-minute 5-star package is ₹19,999. We confirm the price on WhatsApp before you book, and nothing gets added later.",
+      "A 60-minute body massage at our outlet is ₹1,499, and our 120-minute 5-star hotel or in-room home spa package is ₹12,999. We confirm the price on WhatsApp before you book, and nothing gets added later.",
   },
   {
     question: "Do you have a Russian spa in Greater Kailash?",
@@ -137,7 +137,7 @@ const heroChips = [
 ];
 
 const quickFacts = [
-  { value: "₹1,999", label: "Starting Price", note: "60-minute massage" },
+  { value: "₹1,499", label: "Starting Price", note: "60-minute massage" },
   { value: "GK 1 & 2", label: "Covered", note: "Outlet or at home" },
   { value: "60–120", label: "Minutes", note: "Pick your session" },
   { value: "₹0", label: "Hidden Charges", note: "Price fixed before you come" },
@@ -162,24 +162,24 @@ const therapists = [
 const pricingPlans = [
   {
     title: "Spa Outlet",
-    price: "₹1,999",
+    price: "₹1,499",
     period: "60 min",
     description: "At our outlet near M Block Market",
     features: ["Oil, Cream or Dry Massage", "Private Room", "Quick Consultation", "Hot Shower After"],
     icon: Leaf,
   },
   {
-    title: "Home & Hotel Spa",
-    price: "₹14,999",
-    period: "90 min",
-    description: "At your home in GK or your hotel room",
-    features: ["Oil, Cream or Dry Massage", "Therapist brings towels & oils", "Complimentary Refreshments", "90 min Session"],
+    title: "Home Spa Visit",
+    price: "₹12,999",
+    period: "120 min",
+    description: "Delivered to your home in Greater Kailash",
+    features: ["Oil, Cream or Dry Massage", "Therapist brings towels & oils", "Complimentary Refreshments", "120 min Session"],
     icon: Home,
     popular: true,
   },
   {
     title: "5 Star Hotel Spa",
-    price: "₹19,999",
+    price: "₹12,999",
     period: "120 min",
     description: "Two full hours with an international therapist",
     features: ["International Therapists", "5-Star Property", "Aromatherapy Oils", "120 min Session"],
@@ -305,7 +305,7 @@ export default function SpaInGreaterkailash() {
 
           <p className="mt-5 font-title text-lg sm:text-2xl text-white">
             For GK 1 &amp; GK 2 <span className="text-secondary" aria-hidden="true">·</span> Near M Block Market{" "}
-            <span className="text-secondary" aria-hidden="true">·</span> From ₹1,999
+            <span className="text-secondary" aria-hidden="true">·</span> From ₹1,499
           </p>
 
           <p className="mt-5 mx-auto max-w-2xl text-sm sm:text-base leading-relaxed text-white/85">

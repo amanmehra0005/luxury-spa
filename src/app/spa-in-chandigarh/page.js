@@ -45,13 +45,13 @@ const serviceSchema = {
     { "@type": "City", name: "Zirakpur" },
   ],
   offers: [
-    { "@type": "Offer", name: "Hotel Room Spa, 90 min", price: "14999", priceCurrency: "INR" },
-    { "@type": "Offer", name: "5 Star Hotel Spa, 120 min", price: "19999", priceCurrency: "INR" },
+    { "@type": "Offer", name: "Hotel Room Spa, 120 min", price: "12999", priceCurrency: "INR" },
+    { "@type": "Offer", name: "5 Star Hotel Spa, 120 min", price: "12999", priceCurrency: "INR" },
   ],
 };
 
 export const metadata = {
-  title: "Russian Spa in Chandigarh & Mohali | Hotel Visits ₹1999",
+  title: "Russian Spa in Chandigarh & Mohali | Hotel Visits ₹1499",
   description:
     "No spa trip needed: our therapists come to your home or hotel in Chandigarh, Mohali & Zirakpur. Russian, Thai & Indian therapists. Get a price on WhatsApp.",
   keywords: [

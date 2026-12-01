@@ -47,7 +47,7 @@ export const faqs = [
   {
     question: "How much does a deep tissue massage cost in Delhi?",
     answer:
-      "A 60-minute deep tissue massage at our outlets is ₹1,999. A 90-minute session at your home or hotel is ₹14,999, and the 120-minute 5-star hotel session is ₹19,999. We confirm the price on WhatsApp before you book.",
+      "A 60-minute deep tissue massage at our outlets is ₹1,499, and our 120-minute 5-star hotel or in-room home session is ₹12,999. We confirm the price on WhatsApp before you book.",
   },
   {
     question: "Should I book 60 or 90 minutes?",
@@ -57,7 +57,7 @@ export const faqs = [
   {
     question: "Can I get a deep tissue massage at home in Delhi?",
     answer:
-      "Yes. A therapist can come to your home or hotel anywhere in Delhi NCR. A 90-minute in-home deep tissue massage is ₹14,999. All you need is a quiet room with a bit of space around the bed.",
+      "Yes. A therapist can come to your home or hotel anywhere in Delhi NCR. A 120-minute in-home deep tissue massage is ₹12,999. All you need is a quiet room with a bit of space around the bed.",
   },
   {
     question: "Where can I get a deep tissue massage near me?",
@@ -155,7 +155,7 @@ const heroChips = [
 ];
 
 const quickFacts = [
-  { value: "₹1,999", label: "Starting Price", note: "60-minute session" },
+  { value: "₹1,499", label: "Starting Price", note: "60-minute session" },
   { value: "24+", label: "Outlets", note: "Across Delhi NCR" },
   { value: "60–120", label: "Minutes", note: "Pick your session" },
   { value: "₹0", label: "Hidden Charges", note: "Price fixed before you book" },
@@ -182,27 +182,26 @@ const ways = [
   {
     icon: Leaf,
     title: "At an Outlet",
-    price: "₹1,999 / 60 min",
+    price: "₹1,499 / 60 min",
     text: "Visit one of our 24+ outlets across Delhi NCR. Our Karol Bagh outlet has many of our most experienced deep tissue therapists.",
   },
   {
     icon: Home,
     title: "At Home",
-    price: "₹14,999 / 90 min",
+    price: "₹12,999 / 120 min",
     text: "Our mobile deep tissue massage service comes to you. The therapist brings everything, and you don't have to drive home stiff and sore.",
   },
   {
     icon: Hotel,
     title: "At Your Hotel",
-    price: "₹14,999–₹19,999",
+    price: "₹12,999 / 120 min",
     text: "Staying in Delhi for work? Send your hotel and room number. Long flights and hotel beds are hard on the back.",
   },
 ];
 
 const priceRows = [
-  { option: "Outlet", time: "60 min", price: "₹1,999", note: "One or two focus areas" },
-  { option: "Home or Hotel", time: "90 min", price: "₹14,999", note: "Full body deep tissue, no rush" },
-  { option: "5 Star Hotel Spa", time: "120 min", price: "₹19,999", note: "International therapist" },
+  { option: "Spa Outlet", time: "60 min", price: "₹1,499", note: "One or two focus areas, private room" },
+  { option: "5 Star Hotel & Home Spa", time: "120 min", price: "₹12,999", note: "International therapist, full body deep tissue" },
 ];
 
 const sessionSteps = [
@@ -324,7 +323,7 @@ export default function DeepTissueMassagePage() {
           </h1>
 
           <p className="mt-5 font-title text-lg sm:text-2xl text-white">
-            Firm Pressure for Back, Neck and Shoulder Pain, From ₹1,999
+            Firm Pressure for Back, Neck and Shoulder Pain, From ₹1,499
           </p>
 
           <p className="mt-5 mx-auto max-w-2xl text-sm sm:text-base leading-relaxed text-white/85">
